@@ -1,0 +1,54 @@
+{
+    "key": "group_global_developments",
+    "title": "Global Developments Slider",
+    "fields": [
+        {
+            "key": "field_gd_title",
+            "label": "Developments Section Title",
+            "name": "global_developments_title",
+            "type": "text",
+            "instructions": "Default: 'LATEST DEVELOPMENTS'"
+        },
+        {
+            "key": "field_gd_subtitle",
+            "label": "Developments Section Subtitle",
+            "name": "global_developments_subtitle",
+            "type": "text",
+            "instructions": "Default: 'New Machinery & Infrastructure Upgrades'"
+        },
+        {
+            "key": "field_gd_list",
+            "label": "Developments List",
+            "name": "global_developments_list",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Machine Card",
+            "sub_fields": [
+                {
+                    "key": "field_gd_item_image",
+                    "label": "Image",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_gd_item_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "acf-options"
+            }
+        ]
+    ],
+    "active": true
+}

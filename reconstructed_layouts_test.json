@@ -1,0 +1,217 @@
+{
+    "aria-label": "",
+    "type": "flexible_content",
+    "instructions": "",
+    "required": false,
+    "conditional_logic": false,
+    "wrapper": {
+        "width": "",
+        "class": "",
+        "id": ""
+    },
+    "layouts": {
+        "layout_hero": {
+            "key": "layout_hero",
+            "name": "hero",
+            "label": "Hero Section",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "layout_stats": {
+            "key": "layout_stats",
+            "name": "stats",
+            "label": "Stats Strip",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "layout_section-why-mann": {
+            "key": "layout_section-why-mann",
+            "name": "section-why-mann",
+            "label": "Why Mann / About Section",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "layout_partners": {
+            "key": "layout_partners",
+            "name": "partners",
+            "label": "Trusted Partners & Stats",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "layout_services-grid": {
+            "key": "layout_services-grid",
+            "name": "services-grid",
+            "label": "Specialized Solutions Grid",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "layout_industries": {
+            "key": "layout_industries",
+            "name": "industries",
+            "label": "Industries Served Grid",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "layout_quality": {
+            "key": "layout_quality",
+            "name": "quality",
+            "label": "Inspection + Quality Assurance",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "layout_contact": {
+            "key": "layout_contact",
+            "name": "contact",
+            "label": "Contact Section",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "inner-hero": {
+            "key": "layout_inner-hero",
+            "name": "inner-hero",
+            "label": "Inner Page Hero",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "about-content": {
+            "key": "layout_about-content",
+            "name": "about-content",
+            "label": "About Us Content",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "foundation-cards": {
+            "key": "layout_foundation-cards",
+            "name": "foundation-cards",
+            "label": "Foundation Cards",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "certified-excellence": {
+            "key": "layout_certified-excellence",
+            "name": "certified-excellence",
+            "label": "Certified for Excellence",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "testimonials": {
+            "key": "layout_testimonials",
+            "name": "testimonials",
+            "label": "Testimonials Slider",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "precision-machinery": {
+            "key": "layout_precision-machinery",
+            "name": "precision-machinery",
+            "label": "Precision Machinery Slider",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "hiring": {
+            "key": "layout_hiring",
+            "name": "hiring",
+            "label": "Hiring Section",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "service-hero": {
+            "key": "layout_service-hero",
+            "name": "service-hero",
+            "label": "Service Hero",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "single-image-block": {
+            "key": "layout_single-image-block",
+            "name": "single-image-block",
+            "label": "Single Image Block",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "service-intro": {
+            "key": "layout_service-intro",
+            "name": "service-intro",
+            "label": "Service Intro Layout",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "service-checklist": {
+            "key": "layout_service-checklist",
+            "name": "service-checklist",
+            "label": "Service Checklist",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "service-cards": {
+            "key": "layout_service-cards",
+            "name": "service-cards",
+            "label": "Service Cards Grid",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "service-double-list": {
+            "key": "layout_service-double-list",
+            "name": "service-double-list",
+            "label": "Service Double List",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "global-services-grid": {
+            "key": "layout_global-services-grid",
+            "name": "global-services-grid",
+            "label": "Global Services Grid",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "machine-spec-dashboard": {
+            "key": "layout_machine-spec-dashboard",
+            "name": "machine-spec-dashboard",
+            "label": "Machine Spec Dashboard",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "service-split-image-list": {
+            "key": "layout_service-split-image-list",
+            "name": "service-split-image-list",
+            "label": "Service Split Panel Showcases",
+            "display": "block",
+            "min": "",
+            "max": ""
+        },
+        "service-highlight-box": {
+            "key": "layout_service-highlight-box",
+            "name": "service-highlight-box",
+            "label": "Service Highlight Box",
+            "display": "block",
+            "min": "",
+            "max": ""
+        }
+    },
+    "min": "",
+    "max": "",
+    "button_label": "Add Row"
+}

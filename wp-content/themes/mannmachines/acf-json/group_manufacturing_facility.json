@@ -1,0 +1,290 @@
+{
+    "key": "group_manufacturing_facility",
+    "title": "Manufacturing Facility Details",
+    "fields": [
+        {
+            "key": "field_mf_hero_title",
+            "label": "Hero Title",
+            "name": "hero_title",
+            "type": "text",
+            "instructions": "Leave blank to fall back to default title ('Manufacturing Facility')"
+        },
+        {
+            "key": "field_mf_hero_description",
+            "label": "Hero Description",
+            "name": "hero_description",
+            "type": "textarea",
+            "rows": 3,
+            "instructions": "Leave blank to fall back to default subtitle"
+        },
+        {
+            "key": "field_mf_hero_background",
+            "label": "Hero Background Image",
+            "name": "hero_background",
+            "type": "image",
+            "return_format": "array"
+        },
+        {
+            "key": "field_mf_machines",
+            "label": "Machines & Lists Grid",
+            "name": "machines",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Machine / Grid Item",
+            "sub_fields": [
+                {
+                    "key": "field_mf_machine_type",
+                    "label": "Layout Type",
+                    "name": "type",
+                    "type": "select",
+                    "choices": {
+                        "machine": "Standard Machine Card",
+                        "detailed_machine": "Detailed Machine Card (Single Spec Col + Desc)",
+                        "double_machine": "Double Machine Card (Two Columns)",
+                        "lathes_list": "Lathes Lists Block (Bullet lists)",
+                        "boring_mill": "Boring Mill Layout (Desc + Right Specs Col)",
+                        "surface_grinder": "Surface Grinder Layout"
+                    },
+                    "default_value": "machine",
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_mf_machine_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text",
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "!=",
+                                "value": "lathes_list"
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "key": "field_mf_machine_subtitle",
+                    "label": "Subtitle",
+                    "name": "subtitle",
+                    "type": "text",
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "==",
+                                "value": "machine"
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "key": "field_mf_machine_image",
+                    "label": "Image",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "array",
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "!=",
+                                "value": "lathes_list"
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "key": "field_mf_machine_description",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 3,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "in",
+                                "value": ["detailed_machine", "boring_mill"]
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "key": "field_mf_machine_specs",
+                    "label": "Specifications",
+                    "name": "specs",
+                    "type": "repeater",
+                    "layout": "table",
+                    "button_label": "Add Spec",
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "in",
+                                "value": ["machine", "detailed_machine", "boring_mill", "surface_grinder"]
+                            }
+                        ]
+                    ],
+                    "sub_fields": [
+                        {
+                            "key": "field_mf_machine_spec_item",
+                            "label": "Specification",
+                            "name": "spec",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "key": "field_mf_machine_left_desc",
+                    "label": "Left Column Description",
+                    "name": "left_desc",
+                    "type": "textarea",
+                    "rows": 3,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "==",
+                                "value": "double_machine"
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "key": "field_mf_machine_left_specs",
+                    "label": "Left Column Specifications",
+                    "name": "left_specs",
+                    "type": "repeater",
+                    "layout": "table",
+                    "button_label": "Add Left Spec",
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "==",
+                                "value": "double_machine"
+                            }
+                        ]
+                    ],
+                    "sub_fields": [
+                        {
+                            "key": "field_mf_machine_left_spec_item",
+                            "label": "Specification",
+                            "name": "spec",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "key": "field_mf_machine_right_title",
+                    "label": "Right Column Title",
+                    "name": "right_title",
+                    "type": "text",
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "==",
+                                "value": "double_machine"
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "key": "field_mf_machine_right_specs",
+                    "label": "Right Column Specifications",
+                    "name": "right_specs",
+                    "type": "repeater",
+                    "layout": "table",
+                    "button_label": "Add Right Spec",
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "==",
+                                "value": "double_machine"
+                            }
+                        ]
+                    ],
+                    "sub_fields": [
+                        {
+                            "key": "field_mf_machine_right_spec_item",
+                            "label": "Specification",
+                            "name": "spec",
+                            "type": "text"
+                        }
+                    ]
+                },
+                {
+                    "key": "field_mf_machine_right_desc",
+                    "label": "Right Column Description",
+                    "name": "right_desc",
+                    "type": "textarea",
+                    "rows": 3,
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "==",
+                                "value": "double_machine"
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "key": "field_mf_lathes_sections",
+                    "label": "Lathes Sub-sections",
+                    "name": "lathes_sections",
+                    "type": "repeater",
+                    "layout": "block",
+                    "button_label": "Add Sub-section",
+                    "conditional_logic": [
+                        [
+                            {
+                                "field": "field_mf_machine_type",
+                                "operator": "==",
+                                "value": "lathes_list"
+                            }
+                        ]
+                    ],
+                    "sub_fields": [
+                        {
+                            "key": "field_mf_lathes_section_title",
+                            "label": "Sub-section Title",
+                            "name": "title",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_mf_lathes_section_items",
+                            "label": "Bullet Items",
+                            "name": "items",
+                            "type": "repeater",
+                            "layout": "table",
+                            "button_label": "Add Item",
+                            "sub_fields": [
+                                {
+                                    "key": "field_mf_lathes_section_item_text",
+                                    "label": "Item Text",
+                                    "name": "item",
+                                    "type": "text"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "template-manufacturing-facility.php"
+            }
+        ]
+    ],
+    "active": true,
+    "modified": 1781264422
+}

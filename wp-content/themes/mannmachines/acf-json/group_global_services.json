@@ -1,0 +1,68 @@
+{
+    "key": "group_global_services",
+    "title": "Global Services Grid",
+    "fields": [
+        {
+            "key": "field_gs_title",
+            "label": "Section Title",
+            "name": "global_services_title",
+            "type": "text",
+            "instructions": "Default: 'SERVICES'"
+        },
+        {
+            "key": "field_gs_subtitle",
+            "label": "Section Subtitle / Tagline",
+            "name": "global_services_subtitle",
+            "type": "text",
+            "instructions": "Default: 'Built for Industrial Performance'"
+        },
+        {
+            "key": "field_gs_list",
+            "label": "Services List",
+            "name": "global_services_list",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Service",
+            "sub_fields": [
+                {
+                    "key": "field_gs_item_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_gs_item_icon",
+                    "label": "Material Icon Name",
+                    "name": "icon",
+                    "type": "text",
+                    "instructions": "Enter name of Google Material Symbol, e.g., 'layers', 'adjust', 'settings_input_component'."
+                },
+                {
+                    "key": "field_gs_item_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 3
+                },
+                {
+                    "key": "field_gs_item_link",
+                    "label": "Link Page",
+                    "name": "link",
+                    "type": "page_link",
+                    "return_format": "value",
+                    "instructions": "Select the target page to link this card to."
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "acf-options"
+            }
+        ]
+    ],
+    "active": true
+}
