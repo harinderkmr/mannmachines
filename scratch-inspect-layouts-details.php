@@ -1,21 +1,18 @@
 <?php
-$json_path = __DIR__ . '/wp-content/themes/mannmachines/acf-json/group_page_sections.json';
-$json = json_decode(file_get_contents($json_path), true);
-$layouts = $json['fields'][0]['layouts'];
+define('WP_ADMIN', true);
+require_once __DIR__ . '/wp-load.php';
 
-$layouts_to_check = ['service-cards', 'service-intro', 'service-double-list', 'machine-spec-dashboard', 'service-split-image-list', 'service-highlight-box'];
-
-foreach ($layouts_to_check as $lname) {
-    if (isset($layouts[$lname])) {
-        echo "=== Layout: $lname ===\n";
-        $sub_fields = $layouts[$lname]['sub_fields'];
-        foreach ($sub_fields as $sf) {
-            echo "  Field Key: {$sf['key']} | Name: {$sf['name']} | Type: {$sf['type']}\n";
-            if ($sf['name'] === 'style_mode') {
-                echo "    Choices: " . json_encode($sf['choices']) . "\n";
-            }
-        }
+global $wpdb;
+$field = $wpdb->get_row("SELECT * FROM {$wpdb->posts} WHERE post_name = 'field_page_sections' AND post_type = 'acf-field'");
+if ($field) {
+    $content = unserialize($field->post_content);
+    if (isset($content['layouts']['seal-kits'])) {
+        $seal_kits = $content['layouts']['seal-kits'];
+        echo "Layout keys: " . implode(', ', array_keys($seal_kits)) . "\n";
+        var_dump($seal_kits);
     } else {
-        echo "Layout $lname not found.\n";
+        echo "Layout 'seal-kits' not found.\n";
     }
+} else {
+    echo "Field not found.\n";
 }
