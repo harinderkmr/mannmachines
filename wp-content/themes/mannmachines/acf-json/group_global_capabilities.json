@@ -1,0 +1,68 @@
+{
+    "key": "group_global_capabilities",
+    "title": "Global Capabilities",
+    "fields": [
+        {
+            "key": "field_gca_title",
+            "label": "Section Title",
+            "name": "global_capabilities_title",
+            "type": "text",
+            "instructions": "Default: 'CAPABILITIES'"
+        },
+        {
+            "key": "field_gca_subtitle",
+            "label": "Section Subtitle / Tagline",
+            "name": "global_capabilities_subtitle",
+            "type": "text",
+            "instructions": "Default: 'Built for Industrial Performance'"
+        },
+        {
+            "key": "field_gca_list",
+            "label": "Capabilities List",
+            "name": "global_capabilities_list",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Capability",
+            "sub_fields": [
+                {
+                    "key": "field_gca_item_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_gca_item_icon",
+                    "label": "Material Icon Name",
+                    "name": "icon",
+                    "type": "text",
+                    "instructions": "Enter name of Google Material Symbol, e.g., 'layers', 'precision_manufacturing', 'construction', 'settings_input_component', 'verified'."
+                },
+                {
+                    "key": "field_gca_item_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 3
+                },
+                {
+                    "key": "field_gca_item_link",
+                    "label": "Link Page",
+                    "name": "link",
+                    "type": "page_link",
+                    "return_format": "value",
+                    "instructions": "Select the target page to link this card to."
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "acf-options"
+            }
+        ]
+    ],
+    "active": true
+}

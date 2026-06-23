@@ -2619,6 +2619,70 @@
                     "display": "block",
                     "sub_fields": [
                         {
+                            "key": "field_6a38ea0fd4227",
+                            "label": "Padding Top",
+                            "name": "padding_top",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the top padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
+                            "key": "field_6a38ea24d4228",
+                            "label": "Padding Bottom",
+                            "name": "padding_bottom",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the bottom padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
                             "key": "field_single_img_blk_title",
                             "label": "Title",
                             "name": "title",
@@ -3425,6 +3489,256 @@
                     "min": "",
                     "max": ""
                 },
+                "global-developments-slider": {
+                    "key": "layout_global-developments-slider",
+                    "name": "global-developments-slider",
+                    "label": "Global Developments Slider",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_global_dev_title_override",
+                            "label": "Title Override",
+                            "name": "title_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_global_dev_sub_override",
+                            "label": "Subtitle Override",
+                            "name": "subtitle_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "global-industries-grid": {
+                    "key": "layout_global-industries-grid",
+                    "name": "global-industries-grid",
+                    "label": "Global Industries Grid",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_global_ind_title_override",
+                            "label": "Title Override",
+                            "name": "title_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_global_ind_sub_override",
+                            "label": "Subtitle Override",
+                            "name": "subtitle_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "global-product-range": {
+                    "key": "layout_global-product-range",
+                    "name": "global-product-range",
+                    "label": "Global Product Range",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_global_prod_title_override",
+                            "label": "Title Override",
+                            "name": "title_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_global_prod_sub_override",
+                            "label": "Subtitle Override",
+                            "name": "subtitle_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "global-product-range-2": {
+                    "key": "layout_global-product-range-2",
+                    "name": "global-product-range-2",
+                    "label": "Global Product Range 2",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_global_prod2_title_override",
+                            "label": "Title Override",
+                            "name": "title_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_global_prod2_sub_override",
+                            "label": "Subtitle Override",
+                            "name": "subtitle_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "global-capabilities": {
+                    "key": "layout_global-capabilities",
+                    "name": "global-capabilities",
+                    "label": "Global Capabilities",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_global_cap_title_override",
+                            "label": "Title Override",
+                            "name": "title_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_global_cap_sub_override",
+                            "label": "Subtitle Override",
+                            "name": "subtitle_override",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
                 "machine-spec-dashboard": {
                     "key": "layout_machine-spec-dashboard",
                     "name": "machine-spec-dashboard",
@@ -3456,6 +3770,70 @@
                             "ajax": 0,
                             "placeholder": "",
                             "return_format": "value",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
+                            "key": "field_6a38ec362afd8",
+                            "label": "Padding Top",
+                            "name": "padding_top",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the top padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
+                            "key": "field_6a38ec402afd9",
+                            "label": "Padding Bottom",
+                            "name": "padding_bottom",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the bottom padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
                             "create_options": 0,
                             "save_options": 0
                         },
@@ -3902,6 +4280,91 @@
                             "save_options": 0
                         },
                         {
+                            "key": "field_6a3929f0c0ce9",
+                            "label": "left_border",
+                            "name": "left_border",
+                            "aria-label": "",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "message": "",
+                            "default_value": 0,
+                            "allow_in_bindings": 0,
+                            "ui_on_text": "",
+                            "ui_off_text": "",
+                            "ui": 1
+                        },
+                        {
+                            "key": "field_6a3926eb034ec",
+                            "label": "Padding Top",
+                            "name": "padding_top",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the top padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
+                            "key": "field_6a3926ff034ed",
+                            "label": "Padding Bottom",
+                            "name": "padding_bottom",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the bottom padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
                             "key": "field_highlight_box_text",
                             "label": "Highlight Statement Text",
                             "name": "text",
@@ -3920,6 +4383,67 @@
                             "new_lines": "",
                             "maxlength": "",
                             "placeholder": ""
+                        },
+                        {
+                            "key": "field_6a392a9859078",
+                            "label": "background_type",
+                            "name": "background_type",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (Theme Container Color)",
+                                "transparent": "Transparent",
+                                "custom": "Custom Color"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 0,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
+                            "key": "field_6a392aca59079",
+                            "label": "background_color",
+                            "name": "background_color",
+                            "aria-label": "",
+                            "type": "color_picker",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": [
+                                [
+                                    {
+                                        "field": "field_6a392a9859078",
+                                        "operator": "==",
+                                        "value": "custom"
+                                    }
+                                ]
+                            ],
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "enable_opacity": 0,
+                            "return_format": "string",
+                            "allow_in_bindings": 0,
+                            "show_custom_palette": 0,
+                            "show_color_wheel": 1,
+                            "custom_palette_source": "",
+                            "palette_colors": ""
                         }
                     ],
                     "min": "",
@@ -3956,6 +4480,70 @@
                             "ajax": 0,
                             "placeholder": "",
                             "return_format": "value",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
+                            "key": "field_6a391ae71d872",
+                            "label": "Padding Top",
+                            "name": "padding_top",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the top padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
+                            "key": "field_6a391af61d873",
+                            "label": "Padding Bottom",
+                            "name": "padding_bottom",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the bottom padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
                             "create_options": 0,
                             "save_options": 0
                         },
@@ -4112,6 +4700,70 @@
                             "save_options": 0
                         },
                         {
+                            "key": "field_6a38eba33d68c",
+                            "label": "Padding Top",
+                            "name": "padding_top",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the top padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
+                            "key": "field_6a38ebb83d68d",
+                            "label": "Padding Bottom",
+                            "name": "padding_bottom",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "Select the bottom padding for this section.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "default": "Default (120px)",
+                                "none": "None (0px)",
+                                "small": "Small (60px)",
+                                "medium": "Medium (80px)",
+                                "large": "Large (160px)"
+                            },
+                            "default_value": "default",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "allow_in_bindings": 1,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": "",
+                            "create_options": 0,
+                            "save_options": 0
+                        },
+                        {
                             "key": "field_icon_chk_left_border",
                             "label": "Show Left Border",
                             "name": "left_border",
@@ -4153,13 +4805,13 @@
                         },
                         {
                             "key": "field_icon_chk_items",
-                            "label": "FAQ Items",
+                            "label": "Key Items",
                             "name": "items",
                             "aria-label": "",
                             "type": "repeater",
                             "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
+                            "required": 0,
+                            "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
                                 "class": "",
@@ -4168,9 +4820,9 @@
                             "layout": "row",
                             "min": 0,
                             "max": 0,
-                            "rows_per_page": 20,
-                            "button_label": "Add Row",
                             "collapsed": "",
+                            "button_label": "Add Row",
+                            "rows_per_page": 20,
                             "sub_fields": [
                                 {
                                     "key": "field_icon_chk_item_icon",
@@ -4563,8 +5215,8 @@
                             "aria-label": "",
                             "type": "select",
                             "instructions": "Select the top padding for this section.",
-                            "required": false,
-                            "conditional_logic": false,
+                            "required": 0,
+                            "conditional_logic": 0,
                             "wrapper": {
                                 "width": "50",
                                 "class": "",
@@ -4578,12 +5230,13 @@
                                 "large": "Large (160px)"
                             },
                             "default_value": "default",
+                            "return_format": "value",
                             "multiple": 0,
                             "allow_null": 0,
+                            "allow_in_bindings": 1,
                             "ui": 0,
                             "ajax": 0,
                             "placeholder": "",
-                            "return_format": "value",
                             "create_options": 0,
                             "save_options": 0
                         },
@@ -4834,5 +5487,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1781874877
+    "modified": 1782135865
 }

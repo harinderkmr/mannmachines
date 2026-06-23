@@ -1,0 +1,139 @@
+{
+    "key": "group_contact",
+    "title": "Contact Page Details",
+    "fields": [
+        {
+            "key": "field_contact_hero_badge",
+            "label": "Hero Badge",
+            "name": "contact_hero_badge",
+            "type": "text",
+            "default_value": "CONTACT MANN HYDRAULICS"
+        },
+        {
+            "key": "field_contact_hero_title",
+            "label": "Hero Title (White text)",
+            "name": "contact_hero_title",
+            "type": "text",
+            "default_value": "GET IN TOUCH"
+        },
+        {
+            "key": "field_contact_hero_colored_title",
+            "label": "Hero Colored Title",
+            "name": "contact_hero_colored_title",
+            "type": "text",
+            "default_value": "WITH OUR TEAM"
+        },
+        {
+            "key": "field_contact_hero_description",
+            "label": "Hero Description",
+            "name": "contact_hero_description",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "Whether you need hydraulic cylinder services, CNC machining, fabrication, custom manufacturing, or quality inspection, our team is ready to discuss your project requirements."
+        },
+        {
+            "key": "field_contact_hero_background",
+            "label": "Hero Background Image",
+            "name": "contact_hero_background",
+            "type": "image",
+            "return_format": "array"
+        },
+        {
+            "key": "field_contact_info_phone",
+            "label": "Phone Number Label",
+            "name": "contact_info_phone",
+            "type": "text",
+            "default_value": "905-488-MANN (6266)"
+        },
+        {
+            "key": "field_contact_info_phone_link",
+            "label": "Phone Number Link",
+            "name": "contact_info_phone_link",
+            "type": "text",
+            "default_value": "tel:905-488-6266"
+        },
+        {
+            "key": "field_contact_info_email",
+            "label": "Email Address",
+            "name": "contact_info_email",
+            "type": "text",
+            "default_value": "sales@mannhydraulics.com"
+        },
+        {
+            "key": "field_contact_info_location",
+            "label": "Location Address",
+            "name": "contact_info_location",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "245 Advanced Blvd,\nBrampton, Ontario L6T 4J2"
+        },
+        {
+            "key": "field_contact_form_title",
+            "label": "Form Title",
+            "name": "contact_form_title",
+            "type": "text",
+            "default_value": "SEND A MESSAGE"
+        },
+        {
+            "key": "field_contact_form_subtitle",
+            "label": "Form Subtitle",
+            "name": "contact_form_subtitle",
+            "type": "text",
+            "default_value": "Fill out the form below and we will get back to you shortly."
+        },
+        {
+            "key": "field_contact_form_shortcode",
+            "label": "Form Shortcode",
+            "name": "contact_form_shortcode",
+            "type": "text",
+            "instructions": "Leave blank to fall back to default mockup form layout"
+        },
+        {
+            "key": "field_contact_why_title",
+            "label": "Why Section Title",
+            "name": "contact_why_title",
+            "type": "text",
+            "default_value": "Why Work With Mann Hydraulics"
+        },
+        {
+            "key": "field_contact_why_features",
+            "label": "Why Features List",
+            "name": "contact_why_features",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Feature Block",
+            "sub_fields": [
+                {
+                    "key": "field_contact_why_features_icon",
+                    "label": "Material Icon Name",
+                    "name": "icon",
+                    "type": "text",
+                    "default_value": "check_circle"
+                },
+                {
+                    "key": "field_contact_why_features_title",
+                    "label": "Feature Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_contact_why_features_description",
+                    "label": "Feature Description",
+                    "name": "description",
+                    "type": "text"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "template-contact.php"
+            }
+        ]
+    ],
+    "active": true,
+    "modified": 1781264422
+}

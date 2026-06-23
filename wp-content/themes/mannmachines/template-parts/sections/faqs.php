@@ -9,11 +9,52 @@ $style_mode = get_sub_field('style_mode') ?: 'light';
 $title = get_sub_field('title') ?: 'Application Areas';
 $items = get_sub_field('items');
 
+$padding_top = get_sub_field('padding_top') ?: 'default';
+$padding_bottom = get_sub_field('padding_bottom') ?: 'default';
+
+// Map padding classes
+$padding_class = '';
+switch ($padding_top) {
+    case 'none':
+        $padding_class .= ' pt-0';
+        break;
+    case 'small':
+        $padding_class .= ' pt-[60px]';
+        break;
+    case 'medium':
+        $padding_class .= ' pt-20';
+        break;
+    case 'large':
+        $padding_class .= ' pt-40';
+        break;
+    default:
+        $padding_class .= ' pt-section-padding';
+        break;
+}
+
+switch ($padding_bottom) {
+    case 'none':
+        $padding_class .= ' pb-0';
+        break;
+    case 'small':
+        $padding_class .= ' pb-[60px]';
+        break;
+    case 'medium':
+        $padding_class .= ' pb-20';
+        break;
+    case 'large':
+        $padding_class .= ' pb-40';
+        break;
+    default:
+        $padding_class .= ' pb-section-padding';
+        break;
+}
+
 if (!empty($items) && is_array($items)):
     ?>
     <?php if ($style_mode === 'dark'): ?>
         <section
-            class="bg-surface text-white py-section-padding px-margin-mobile md:px-margin-desktop border-t border-outline-variant/30">
+            class="bg-surface text-white px-margin-mobile md:px-margin-desktop border-t border-outline-variant/30 <?= esc_attr(trim($padding_class)); ?>">
             <div class="max-w-[1280px] mx-auto w-full">
                 <div>
                     <!-- Categories Grid (Dark Mode) -->
@@ -50,11 +91,11 @@ if (!empty($items) && is_array($items)):
             </div>
         </section>
     <?php else: // Light Mode ?>
-        <section class="bg-white text-black py-section-padding px-margin-mobile md:px-margin-desktop">
+        <section class="bg-white text-black px-margin-mobile md:px-margin-desktop <?= esc_attr(trim($padding_class)); ?>">
             <div class="max-w-[1280px] mx-auto w-full">
                 <div>
                     <!-- Categories Grid (Light Mode) -->
-                    <div class="my-8 p-6 bg-[#f7f9fb] border border-neutral-200 clear-both text-black">
+                    <div class="my-8 p-6 mt-0 mb-0 bg-[#f7f9fb] border border-neutral-200 clear-both text-black">
                         <?php if (!empty($title)): ?>
                             <h3 class="font-headline-md text-headline-md text-[#68000e] mb-6 uppercase"><?= esc_html($title); ?>
                             </h3>

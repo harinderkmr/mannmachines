@@ -1,0 +1,68 @@
+{
+    "key": "group_global_products_2",
+    "title": "Global Product Range 2",
+    "fields": [
+        {
+            "key": "field_gp2_title",
+            "label": "Section Title",
+            "name": "global_products_2_title",
+            "type": "text",
+            "instructions": "Default: 'PRODUCTS'"
+        },
+        {
+            "key": "field_gp2_subtitle",
+            "label": "Section Subtitle / Tagline",
+            "name": "global_products_2_subtitle",
+            "type": "text",
+            "instructions": "Default: 'Built for Industrial Performance'"
+        },
+        {
+            "key": "field_gp2_list",
+            "label": "Products List 2",
+            "name": "global_products_2_list",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Product",
+            "sub_fields": [
+                {
+                    "key": "field_gp2_item_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_gp2_item_icon",
+                    "label": "Material Icon Name",
+                    "name": "icon",
+                    "type": "text",
+                    "instructions": "Enter name of Google Material Symbol, e.g., 'construction', 'engineering', 'recycling', 'settings_input_component', 'cyclone'."
+                },
+                {
+                    "key": "field_gp2_item_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 3
+                },
+                {
+                    "key": "field_gp2_item_link",
+                    "label": "Link Page",
+                    "name": "link",
+                    "type": "page_link",
+                    "return_format": "value",
+                    "instructions": "Select the target page to link this card to."
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "acf-options"
+            }
+        ]
+    ],
+    "active": true
+}

@@ -11,6 +11,47 @@ $title = get_sub_field('title') ?: 'TUXCO HO560 L9213';
 $description = get_sub_field('description');
 $accent_text = get_sub_field('accent_text');
 
+$padding_top = get_sub_field('padding_top') ?: 'default';
+$padding_bottom = get_sub_field('padding_bottom') ?: 'default';
+
+// Map padding classes
+$padding_class = '';
+switch ($padding_top) {
+	case 'none':
+		$padding_class .= ' pt-0';
+		break;
+	case 'small':
+		$padding_class .= ' pt-[60px]';
+		break;
+	case 'medium':
+		$padding_class .= ' pt-20';
+		break;
+	case 'large':
+		$padding_class .= ' pt-40';
+		break;
+	default:
+		$padding_class .= ' pt-section-padding';
+		break;
+}
+
+switch ($padding_bottom) {
+	case 'none':
+		$padding_class .= ' pb-0';
+		break;
+	case 'small':
+		$padding_class .= ' pb-[60px]';
+		break;
+	case 'medium':
+		$padding_class .= ' pb-20';
+		break;
+	case 'large':
+		$padding_class .= ' pb-40';
+		break;
+	default:
+		$padding_class .= ' pb-section-padding';
+		break;
+}
+
 $metrics = [];
 $acf_metrics = get_sub_field('metrics');
 if (!empty($acf_metrics) && is_array($acf_metrics)) {
@@ -29,7 +70,7 @@ if (!empty($acf_metrics) && is_array($acf_metrics)) {
 if (!empty($title) || !empty($description) || !empty($metrics)):
 ?>
 <?php if ($style_mode === 'dark'): ?>
-<section class="bg-surface py-section-padding px-margin-mobile md:px-margin-desktop grid-pattern border-t border-outline-variant/30">
+<section class="bg-surface px-margin-mobile md:px-margin-desktop grid-pattern border-t border-outline-variant/30 <?= esc_attr(trim($padding_class)); ?>">
 	<div class="max-w-[1280px] mx-auto w-full">
 		<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 			<!-- Left: Description and visual accents -->
@@ -88,7 +129,7 @@ if (!empty($title) || !empty($description) || !empty($metrics)):
 	</div>
 </section>
 <?php else: // light mode ?>
-<section class="bg-white text-black py-section-padding px-margin-mobile md:px-margin-desktop">
+<section class="bg-white text-black px-margin-mobile md:px-margin-desktop <?= esc_attr(trim($padding_class)); ?>">
 	<div class="max-w-[1280px] mx-auto w-full">
 		<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
 			<!-- Left: Description and visual accents -->

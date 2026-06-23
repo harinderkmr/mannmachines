@@ -11,6 +11,47 @@ $left_border = get_sub_field('left_border') !== false;
 $columns = get_sub_field('columns') ?: '1';
 $items = get_sub_field('items');
 
+$padding_top = get_sub_field('padding_top') ?: 'default';
+$padding_bottom = get_sub_field('padding_bottom') ?: 'default';
+
+// Map padding classes
+$padding_class = '';
+switch ($padding_top) {
+    case 'none':
+        $padding_class .= ' pt-0';
+        break;
+    case 'small':
+        $padding_class .= ' pt-[60px]';
+        break;
+    case 'medium':
+        $padding_class .= ' pt-20';
+        break;
+    case 'large':
+        $padding_class .= ' pt-40';
+        break;
+    default:
+        $padding_class .= ' pt-section-padding';
+        break;
+}
+
+switch ($padding_bottom) {
+    case 'none':
+        $padding_class .= ' pb-0';
+        break;
+    case 'small':
+        $padding_class .= ' pb-[60px]';
+        break;
+    case 'medium':
+        $padding_class .= ' pb-20';
+        break;
+    case 'large':
+        $padding_class .= ' pb-40';
+        break;
+    default:
+        $padding_class .= ' pb-section-padding';
+        break;
+}
+
 // Determine layout grid classes based on column option
 $grid_class = 'space-y-3';
 if ($columns === '2') {
@@ -26,7 +67,7 @@ if (!empty($items) && is_array($items)):
     ?>
     <?php if ($style_mode === 'dark'): ?>
         <section
-            class="bg-surface text-white py-section-padding px-margin-mobile md:px-margin-desktop border-t border-outline-variant/30">
+            class="bg-surface text-white px-margin-mobile md:px-margin-desktop border-t border-outline-variant/30 <?= esc_attr(trim($padding_class)); ?>">
             <div class="max-w-[1280px] mx-auto w-full">
                 <div>
                     <div class="space-y-6">
@@ -38,7 +79,7 @@ if (!empty($items) && is_array($items)):
                             <?php endif; ?>
                             <ul class="<?= esc_attr($grid_class); ?> font-body-lg text-white">
                                 <?php foreach ($items as $row):
-                                    $icon = !empty($row['icon']) ? $row['icon'] : 'build';
+                                    $icon = !empty($row['icon']) ? $row['icon'] : 'check_circle';
                                     $text = $row['text'] ?? '';
                                     if (empty($text))
                                         continue;
@@ -56,18 +97,18 @@ if (!empty($items) && is_array($items)):
             </div>
         </section>
     <?php else: // Light Mode ?>
-        <section class="bg-white text-black py-section-padding px-margin-mobile md:px-margin-desktop">
+        <section class="bg-white text-black px-margin-mobile md:px-margin-desktop <?= esc_attr(trim($padding_class)); ?>">
             <div class="max-w-[1280px] mx-auto w-full">
                 <div>
                     <div class="space-y-6">
-                        <div class="my-8 p-8 bg-[#f7f9fb] border border-neutral-200  <?= esc_attr($border_class); ?>">
+                        <div class="my-8 mt-0 mb-0 p-8 bg-[#f7f9fb] border border-neutral-200  <?= esc_attr($border_class); ?>">
                             <?php if (!empty($title)): ?>
                                 <h3 class="font-headline-md text-headline-md text-[#68000e] mb-6 uppercase"><?= esc_html($title); ?>
                                 </h3>
                             <?php endif; ?>
                             <ul class="<?= esc_attr($grid_class); ?> font-body-lg text-surface-container-highest">
                                 <?php foreach ($items as $row):
-                                    $icon = !empty($row['icon']) ? $row['icon'] : 'build';
+                                    $icon = !empty($row['icon']) ? $row['icon'] : 'check_circle';
                                     $text = $row['text'] ?? '';
                                     if (empty($text))
                                         continue;
@@ -77,7 +118,7 @@ if (!empty($items) && is_array($items)):
                                             class="material-symbols-outlined text-[#ef7201] mt-1 text-xl"><?= esc_html($icon); ?></span>
                                         <span><?= esc_html($text); ?></span>
                                     </li>
-                                        <?php endforeach; ?>
+                                <?php endforeach; ?>
                             </ul>
                         </div>
                     </div>
