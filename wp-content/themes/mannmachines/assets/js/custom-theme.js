@@ -209,4 +209,62 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // Industries Slider Scroll Logic
+    const industriesContainer = document.getElementById('industries-container');
+    const industriesPrevBtn = document.getElementById('prev-industry');
+    const industriesNextBtn = document.getElementById('next-industry');
+
+    if (industriesContainer && industriesPrevBtn && industriesNextBtn) {
+        const getIndustriesScrollWidth = () => {
+            const firstCard = industriesContainer.firstElementChild;
+            return firstCard ? firstCard.getBoundingClientRect().width + 32 : 0; // card width + gap (gutter is 32px)
+        };
+
+        const updateButtonVisibility = () => {
+            const scrollLeft = industriesContainer.scrollLeft;
+            const scrollWidth = industriesContainer.scrollWidth;
+            const clientWidth = industriesContainer.clientWidth;
+
+            // Fade/disable prev button if at start
+            if (scrollLeft <= 5) {
+                industriesPrevBtn.classList.add('opacity-20', 'pointer-events-none');
+                industriesPrevBtn.classList.remove('opacity-100', 'pointer-events-auto');
+            } else {
+                industriesPrevBtn.classList.remove('opacity-20', 'pointer-events-none');
+                industriesPrevBtn.classList.add('opacity-100', 'pointer-events-auto');
+            }
+
+            // Fade/disable next button if at end
+            if (scrollLeft + clientWidth >= scrollWidth - 5) {
+                industriesNextBtn.classList.add('opacity-20', 'pointer-events-none');
+                industriesNextBtn.classList.remove('opacity-100', 'pointer-events-auto');
+            } else {
+                industriesNextBtn.classList.remove('opacity-20', 'pointer-events-none');
+                industriesNextBtn.classList.add('opacity-100', 'pointer-events-auto');
+            }
+        };
+
+        const scrollIndustries = (direction) => {
+            const step = getIndustriesScrollWidth();
+            industriesContainer.scrollBy({ left: direction * step, behavior: 'smooth' });
+        };
+
+        industriesPrevBtn.addEventListener('click', () => {
+            scrollIndustries(-1);
+        });
+        industriesNextBtn.addEventListener('click', () => {
+            scrollIndustries(1);
+        });
+
+        // Listen for scroll events to update button states dynamically
+        industriesContainer.addEventListener('scroll', updateButtonVisibility);
+
+        // Initial check on load
+        updateButtonVisibility();
+
+        // Check on resize in case limits change
+        window.addEventListener('resize', updateButtonVisibility);
+    }
 });
+

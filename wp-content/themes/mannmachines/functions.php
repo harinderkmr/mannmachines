@@ -148,7 +148,7 @@ add_action('wp_enqueue_scripts', function () {
 		[],
 		filemtime(get_template_directory() . '/assets/css/custom.css')
 	);
-	wp_enqueue_style('bootstrap', "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap-grid.min.css");
+	//wp_enqueue_style('bootstrap', "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap-grid.min.css");
 	//wp_enqueue_style('bootstrap-icons', "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css");
 
 	wp_enqueue_script('home-page', get_template_directory_uri() . '/assets/js/home-page.js', [], null, true);
@@ -191,13 +191,14 @@ if (function_exists('acf_add_options_page')) {
 /**
  * Append menu arrow icon for items with children.
  */
-function mannmachines_add_menu_arrows( $item_output, $item, $depth, $args ) {
-	if ( in_array( 'menu-item-has-children', $item->classes ) ) {
+function mannmachines_add_menu_arrows($item_output, $item, $depth, $args)
+{
+	if (in_array('menu-item-has-children', $item->classes)) {
 		$arrow = '<span class="material-symbols-outlined text-[16px] transition-transform duration-300 group-hover:rotate-180">expand_more</span>';
-		$item_output = str_replace( '</a>', $arrow . '</a>', $item_output );
+		$item_output = str_replace('</a>', $arrow . '</a>', $item_output);
 	}
 	return $item_output;
 }
-add_filter( 'walker_nav_menu_start_el', 'mannmachines_add_menu_arrows', 10, 4 );
+add_filter('walker_nav_menu_start_el', 'mannmachines_add_menu_arrows', 10, 4);
 
 

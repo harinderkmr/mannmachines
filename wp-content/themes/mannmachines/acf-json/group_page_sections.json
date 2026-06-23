@@ -9,8 +9,8 @@
             "aria-label": "",
             "type": "flexible_content",
             "instructions": "",
-            "required": false,
-            "conditional_logic": false,
+            "required": 0,
+            "conditional_logic": 0,
             "wrapper": {
                 "width": "",
                 "class": "",
@@ -47,6 +47,26 @@
                             "max_height": 0,
                             "max_size": 0,
                             "mime_types": ""
+                        },
+                        {
+                            "key": "field_hero_video",
+                            "label": "Background Video",
+                            "name": "hero_video",
+                            "aria-label": "",
+                            "type": "file",
+                            "instructions": "Upload an MP4 video file to use as the background. If left blank, the background image or fallback will be used.",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "library": "all",
+                            "min_size": "",
+                            "max_size": "",
+                            "mime_types": "mp4"
                         },
                         {
                             "key": "field_hero_badge",
@@ -261,7 +281,7 @@
                 },
                 "layout_section-why-mann": {
                     "key": "layout_section-why-mann",
-                    "name": "section-why-mann",
+                    "name": "why-mann",
                     "label": "Why Mann \/ About Section",
                     "display": "block",
                     "sub_fields": [
@@ -310,40 +330,42 @@
                             "label": "Description Paragraph 1",
                             "name": "description_1",
                             "aria-label": "",
-                            "type": "wysiwyg",
+                            "type": "textarea",
                             "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
+                            "required": 0,
+                            "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
                                 "class": "",
                                 "id": ""
                             },
-                            "tabs": "visual",
-                            "toolbar": "basic",
-                            "media_upload": 1,
                             "default_value": "",
-                            "delay": 0
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "rows": "",
+                            "placeholder": "",
+                            "new_lines": ""
                         },
                         {
                             "key": "field_why_description_2",
                             "label": "Description Paragraph 2",
                             "name": "description_2",
                             "aria-label": "",
-                            "type": "wysiwyg",
+                            "type": "textarea",
                             "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
+                            "required": 0,
+                            "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
                                 "class": "",
                                 "id": ""
                             },
-                            "tabs": "visual",
-                            "toolbar": "basic",
-                            "media_upload": 1,
                             "default_value": "",
-                            "delay": 0
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "rows": "",
+                            "placeholder": "",
+                            "new_lines": ""
                         },
                         {
                             "key": "field_why_stat_1_number",
@@ -910,6 +932,23 @@
                                     "maxlength": "",
                                     "placeholder": "",
                                     "parent_repeater": "field_services_list"
+                                },
+                                {
+                                    "key": "field_services_link",
+                                    "label": "Link\/URL",
+                                    "name": "link",
+                                    "aria-label": "",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": false,
+                                    "conditional_logic": false,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array",
+                                    "parent_repeater": "field_services_list"
                                 }
                             ]
                         }
@@ -1106,20 +1145,21 @@
                             "label": "Description Paragraph",
                             "name": "description",
                             "aria-label": "",
-                            "type": "wysiwyg",
+                            "type": "textarea",
                             "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
+                            "required": 0,
+                            "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
                                 "class": "",
                                 "id": ""
                             },
-                            "tabs": "visual",
-                            "toolbar": "basic",
-                            "default_value": "Our priority is providing superior Quality Control. As an AS9100D and CGP certified facility, we maintain rigorous documentation and inspection protocols to ensure every part meets exact specifications.",
-                            "media_upload": 1,
-                            "delay": 0
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "rows": "",
+                            "placeholder": "",
+                            "new_lines": ""
                         },
                         {
                             "key": "field_quality_image",
@@ -1287,6 +1327,136 @@
                                 "id": ""
                             },
                             "return_format": "array"
+                        },
+                        {
+                            "key": "field_quality_modal_title",
+                            "label": "Modal Title",
+                            "name": "modal_title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Official Certifications",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_quality_modal_subtitle",
+                            "label": "Modal Subtitle",
+                            "name": "modal_subtitle",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Mann Hydraulics Quality Assurance & Compliance Documentation",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_quality_tab_1_label",
+                            "label": "Tab 1 Label",
+                            "name": "tab_1_label",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "ISO 9001 \/ AS9100D",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_quality_tab_1_image",
+                            "label": "Tab 1 Image",
+                            "name": "tab_1_image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": ""
+                        },
+                        {
+                            "key": "field_quality_tab_2_label",
+                            "label": "Tab 2 Label",
+                            "name": "tab_2_label",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Controlled Goods (CGP)",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_quality_tab_2_image",
+                            "label": "Tab 2 Image",
+                            "name": "tab_2_image",
+                            "aria-label": "",
+                            "type": "image",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": ""
                         }
                     ],
                     "min": "",
@@ -1402,7 +1572,7 @@
                     "min": "",
                     "max": ""
                 },
-                "inner-hero": {
+                "layout_inner-hero": {
                     "key": "layout_inner-hero",
                     "name": "inner-hero",
                     "label": "Inner Page Hero",
@@ -1477,7 +1647,7 @@
                     "min": "",
                     "max": ""
                 },
-                "about-content": {
+                "layout_about-content": {
                     "key": "layout_about-content",
                     "name": "about-content",
                     "label": "About Us Content",
@@ -1652,7 +1822,7 @@
                     "min": "",
                     "max": ""
                 },
-                "foundation-cards": {
+                "layout_foundation-cards": {
                     "key": "layout_foundation-cards",
                     "name": "foundation-cards",
                     "label": "Foundation Cards",
@@ -1788,7 +1958,7 @@
                     "min": "",
                     "max": ""
                 },
-                "certified-excellence": {
+                "layout_certified-excellence": {
                     "key": "layout_certified-excellence",
                     "name": "certified-excellence",
                     "label": "Certified for Excellence",
@@ -2072,7 +2242,7 @@
                     "min": "",
                     "max": ""
                 },
-                "testimonials": {
+                "layout_testimonials": {
                     "key": "layout_testimonials",
                     "name": "testimonials",
                     "label": "Testimonials Slider",
@@ -2208,7 +2378,7 @@
                     "min": "",
                     "max": ""
                 },
-                "precision-machinery": {
+                "layout_precision-machinery": {
                     "key": "layout_precision-machinery",
                     "name": "precision-machinery",
                     "label": "Precision Machinery Slider",
@@ -2415,7 +2585,7 @@
                     "min": "",
                     "max": ""
                 },
-                "hiring": {
+                "layout_hiring": {
                     "key": "layout_hiring",
                     "name": "hiring",
                     "label": "Hiring Section",
@@ -2497,7 +2667,7 @@
                     "min": "",
                     "max": ""
                 },
-                "service-hero": {
+                "layout_service-hero": {
                     "key": "layout_service-hero",
                     "name": "service-hero",
                     "label": "Service Hero",
@@ -2612,7 +2782,7 @@
                     "min": "",
                     "max": ""
                 },
-                "single-image-block": {
+                "layout_single-image-block": {
                     "key": "layout_single-image-block",
                     "name": "single-image-block",
                     "label": "Single Image Block",
@@ -2815,7 +2985,7 @@
                     "min": "",
                     "max": ""
                 },
-                "service-intro": {
+                "layout_service-intro": {
                     "key": "layout_service-intro",
                     "name": "service-intro",
                     "label": "Service Intro Layout",
@@ -3027,7 +3197,7 @@
                     "min": "",
                     "max": ""
                 },
-                "service-checklist": {
+                "layout_service-checklist": {
                     "key": "layout_service-checklist",
                     "name": "service-checklist",
                     "label": "Service Checklist",
@@ -3129,7 +3299,7 @@
                     "min": "",
                     "max": ""
                 },
-                "service-cards": {
+                "layout_service-cards": {
                     "key": "layout_service-cards",
                     "name": "service-cards",
                     "label": "Service Cards Grid",
@@ -3273,7 +3443,7 @@
                     "min": "",
                     "max": ""
                 },
-                "service-double-list": {
+                "layout_service-double-list": {
                     "key": "layout_service-double-list",
                     "name": "service-double-list",
                     "label": "Service Double List",
@@ -3439,7 +3609,7 @@
                     "min": "",
                     "max": ""
                 },
-                "global-services-grid": {
+                "layout_global-services-grid": {
                     "key": "layout_global-services-grid",
                     "name": "global-services-grid",
                     "label": "Global Services Grid",
@@ -3489,7 +3659,7 @@
                     "min": "",
                     "max": ""
                 },
-                "global-developments-slider": {
+                "layout_global-developments-slider": {
                     "key": "layout_global-developments-slider",
                     "name": "global-developments-slider",
                     "label": "Global Developments Slider",
@@ -3539,7 +3709,7 @@
                     "min": "",
                     "max": ""
                 },
-                "global-industries-grid": {
+                "layout_global-industries-grid": {
                     "key": "layout_global-industries-grid",
                     "name": "global-industries-grid",
                     "label": "Global Industries Grid",
@@ -3589,7 +3759,7 @@
                     "min": "",
                     "max": ""
                 },
-                "global-product-range": {
+                "layout_global-product-range": {
                     "key": "layout_global-product-range",
                     "name": "global-product-range",
                     "label": "Global Product Range",
@@ -3639,7 +3809,7 @@
                     "min": "",
                     "max": ""
                 },
-                "global-product-range-2": {
+                "layout_global-product-range-2": {
                     "key": "layout_global-product-range-2",
                     "name": "global-product-range-2",
                     "label": "Global Product Range 2",
@@ -3689,7 +3859,7 @@
                     "min": "",
                     "max": ""
                 },
-                "global-capabilities": {
+                "layout_global-capabilities": {
                     "key": "layout_global-capabilities",
                     "name": "global-capabilities",
                     "label": "Global Capabilities",
@@ -3739,7 +3909,7 @@
                     "min": "",
                     "max": ""
                 },
-                "machine-spec-dashboard": {
+                "layout_machine-spec-dashboard": {
                     "key": "layout_machine-spec-dashboard",
                     "name": "machine-spec-dashboard",
                     "label": "Machine Spec Dashboard",
@@ -4028,7 +4198,7 @@
                     "min": "",
                     "max": ""
                 },
-                "service-split-image-list": {
+                "layout_service-split-image-list": {
                     "key": "layout_service-split-image-list",
                     "name": "service-split-image-list",
                     "label": "Service Split Panel Showcases",
@@ -4245,7 +4415,7 @@
                     "min": "",
                     "max": ""
                 },
-                "service-highlight-box": {
+                "layout_service-highlight-box": {
                     "key": "layout_service-highlight-box",
                     "name": "service-highlight-box",
                     "label": "Service Highlight Box",
@@ -4449,7 +4619,7 @@
                     "min": "",
                     "max": ""
                 },
-                "faqs": {
+                "layout_faqs": {
                     "key": "layout_faqs",
                     "name": "faqs",
                     "label": "FAQs Section",
@@ -4636,7 +4806,7 @@
                     "min": "",
                     "max": ""
                 },
-                "icon-checklist": {
+                "layout_icon-checklist": {
                     "key": "layout_icon-checklist",
                     "name": "icon-checklist",
                     "label": "Icon Checklist",
@@ -4874,7 +5044,7 @@
                     "min": "",
                     "max": ""
                 },
-                "features-advantages": {
+                "layout_features-advantages": {
                     "key": "layout_features-advantages",
                     "name": "features-advantages",
                     "label": "Features & Advantages Block",
@@ -5162,7 +5332,7 @@
                     "min": "",
                     "max": ""
                 },
-                "seal-kits": {
+                "layout_seal-kits": {
                     "key": "layout_seal-kits",
                     "name": "seal-kits",
                     "label": "Seal Kits & Parts Block",
@@ -5463,9 +5633,9 @@
                     "max": ""
                 }
             },
-            "button_label": "Add Row",
             "min": "",
-            "max": ""
+            "max": "",
+            "button_label": "Add Row"
         }
     ],
     "location": [
@@ -5487,5 +5657,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1782135865
+    "modified": 1782210162
 }
