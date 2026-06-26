@@ -1475,8 +1475,8 @@
                             "aria-label": "",
                             "type": "text",
                             "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
+                            "required": 0,
+                            "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
                                 "class": "",
@@ -1484,6 +1484,7 @@
                             },
                             "default_value": "Let's Engineer Your Solution",
                             "maxlength": "",
+                            "allow_in_bindings": 1,
                             "placeholder": "",
                             "prepend": "",
                             "append": ""
@@ -1549,14 +1550,14 @@
                             "append": ""
                         },
                         {
-                            "key": "field_contact_form_shortcode",
-                            "label": "Contact Form Shortcode (e.g. from CF7 or WPForms)",
+                            "key": "field_section_form_shortcode",
+                            "label": "Contact Form Shortcode",
                             "name": "form_shortcode",
                             "aria-label": "",
                             "type": "text",
                             "instructions": "Paste contact form plugin shortcode here. Leave empty to use default static form.",
-                            "required": false,
-                            "conditional_logic": false,
+                            "required": 0,
+                            "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
                                 "class": "",
@@ -1564,6 +1565,7 @@
                             },
                             "default_value": "",
                             "maxlength": "",
+                            "allow_in_bindings": 1,
                             "placeholder": "",
                             "prepend": "",
                             "append": ""
@@ -5755,5 +5757,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1782461720
+    "modified": 1782475550
 }

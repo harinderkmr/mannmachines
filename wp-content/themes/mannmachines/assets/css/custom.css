@@ -162,54 +162,59 @@
    ========================================== */
 
 /* Align parent relative positioning for groups */
-.bp-nav-list > li.menu-item-has-children {
+.bp-nav-list>li.menu-item-has-children {
   position: relative;
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
 }
 
 /* Parent links flex layout with arrow icon */
-.bp-nav-list > li.menu-item-has-children > a {
+.bp-nav-list>li.menu-item-has-children>a {
   display: inline-flex;
   align-items: center;
   gap: 4px;
 }
 
 /* Transition rotation of arrow icons on hover */
-.bp-nav-list > li.menu-item-has-children > a .material-symbols-outlined {
+.bp-nav-list>li.menu-item-has-children>a .material-symbols-outlined {
   transition: transform 0.3s ease;
   font-size: 16px;
   line-height: 1;
 }
 
-.bp-nav-list > li.menu-item-has-children:hover > a .material-symbols-outlined {
+.bp-nav-list>li.menu-item-has-children:hover>a .material-symbols-outlined {
   transform: rotate(180deg);
 }
 
 /* Default Sub-menu hidden state (Simple Dropdown) */
-.bp-nav-list > li.menu-item-has-children > .sub-menu {
+.bp-nav-list>li.menu-item-has-children>.sub-menu {
   position: absolute;
   top: 100%;
   left: 0;
-  width: 16rem; /* w-64 */
+  width: 16rem;
+  /* w-64 */
   opacity: 0;
   transform: translateY(8px);
   pointer-events: none;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   z-index: 50;
-  
-  background-color: rgba(31, 32, 32, 0.95); /* bg-surface-container/95 */
+
+  background-color: rgba(31, 32, 32, 0.95);
+  /* bg-surface-container/95 */
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(93, 63, 61, 0.3); /* border-outline-variant/30 */
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); /* shadow-2xl */
-  border-radius: 0.75rem; /* rounded-xl (12px) */
+  border: 1px solid rgba(93, 63, 61, 0.3);
+  /* border-outline-variant/30 */
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  /* shadow-2xl */
+  border-radius: 0.75rem;
+  /* rounded-xl (12px) */
   padding: 0.5rem 0;
   margin: 0;
 }
 
 /* Hover show trigger */
-.bp-nav-list > li.menu-item-has-children:hover > .sub-menu {
+.bp-nav-list>li.menu-item-has-children:hover>.sub-menu {
   opacity: 1;
   transform: translateY(0);
   pointer-events: auto;
@@ -228,59 +233,75 @@
   font-family: 'Inter', sans-serif;
   font-size: 14px !important;
   font-weight: 600 !important;
-  text-transform: none !important; /* Title Case */
-  color: #e5e2e1 !important; /* text-on-surface */
+  text-transform: none !important;
+  /* Title Case */
+  color: #e5e2e1 !important;
+  /* text-on-surface */
   transition: all 0.2s ease-in-out;
   border-bottom: none !important;
   letter-spacing: normal !important;
 }
 
 .bp-nav-list .sub-menu a:hover {
-  background-color: rgba(255, 179, 175, 0.1) !important; /* hover:bg-primary/10 */
-  color: #ffb3af !important; /* hover:text-primary */
+  background-color: rgba(255, 179, 175, 0.1) !important;
+  /* hover:bg-primary/10 */
+  color: #ffb3af !important;
+  /* hover:text-primary */
 }
 
 /* MEGA MENU LAYOUT (If parent contains a nested sub-menu) */
-.bp-nav-list > li.menu-item-has-children:has(.sub-menu .menu-item-has-children) > .sub-menu {
+.bp-nav-list>li.menu-item-has-children:has(.sub-menu .menu-item-has-children)>.sub-menu {
   left: 50%;
   transform: translateX(-50%) translateY(8px);
-  width: 860px; /* w-[860px] */
+  width: 860px;
+  /* w-[860px] */
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 1.5rem !important; /* gap-6 */
-  padding: 1.5rem !important; /* p-6 */
-  border-radius: 1rem; /* rounded-2xl (16px) */
+  gap: 1.5rem !important;
+  /* gap-6 */
+  padding: 1.5rem !important;
+  /* p-6 */
+  border-radius: 1rem;
+  /* rounded-2xl (16px) */
 }
 
-.bp-nav-list > li.menu-item-has-children:has(.sub-menu .menu-item-has-children):hover > .sub-menu {
+.bp-nav-list>li.menu-item-has-children:has(.sub-menu .menu-item-has-children):hover>.sub-menu {
   transform: translateX(-50%) translateY(0);
 }
 
 /* Mega Menu Column LI */
-.bp-nav-list > li.menu-item-has-children:has(.sub-menu .menu-item-has-children) > .sub-menu > li {
+.bp-nav-list>li.menu-item-has-children:has(.sub-menu .menu-item-has-children)>.sub-menu>li {
   width: auto;
 }
 
 /* Mega Menu Column Header links (Level-1 items) */
-.bp-nav-list > li.menu-item-has-children:has(.sub-menu .menu-item-has-children) > .sub-menu > li > a {
-  font-size: 12px !important; /* text-xs */
-  color: #ffb3af !important; /* text-primary */
-  border-bottom: 1px solid rgba(93, 63, 61, 0.3) !important; /* border-b border-outline-variant/30 */
-  padding-bottom: 8px !important; /* pb-2 */
-  margin-bottom: 12px !important; /* mb-3 */
-  letter-spacing: 0.1em !important; /* tracking-widest */
+.bp-nav-list>li.menu-item-has-children:has(.sub-menu .menu-item-has-children)>.sub-menu>li>a {
+  font-size: 12px !important;
+  /* text-xs */
+  color: #ffb3af !important;
+  /* text-primary */
+  border-bottom: 1px solid rgba(93, 63, 61, 0.3) !important;
+  /* border-b border-outline-variant/30 */
+  padding-bottom: 8px !important;
+  /* pb-2 */
+  margin-bottom: 12px !important;
+  /* mb-3 */
+  letter-spacing: 0.1em !important;
+  /* tracking-widest */
   font-weight: 700 !important;
   text-transform: uppercase !important;
-  pointer-events: none; /* Just a column header, not clickable link */
+  pointer-events: none;
+  /* Just a column header, not clickable link */
   background: transparent !important;
 }
 
-.bp-nav-list > li.menu-item-has-children:has(.sub-menu .menu-item-has-children) > .sub-menu > li > a .material-symbols-outlined {
-  display: none !important; /* Hide arrow on column header links */
+.bp-nav-list>li.menu-item-has-children:has(.sub-menu .menu-item-has-children)>.sub-menu>li>a .material-symbols-outlined {
+  display: none !important;
+  /* Hide arrow on column header links */
 }
 
 /* Reset Sub-sub-menu structure (Level-2 items) inside Mega Menu columns */
-.bp-nav-list > li.menu-item-has-children:has(.sub-menu .menu-item-has-children) > .sub-menu .sub-menu {
+.bp-nav-list>li.menu-item-has-children:has(.sub-menu .menu-item-has-children)>.sub-menu .sub-menu {
   position: static !important;
   width: auto !important;
   opacity: 1 !important;
@@ -294,35 +315,40 @@
   padding: 0 !important;
   display: flex !important;
   flex-direction: column !important;
-  gap: 8px !important; /* gap-2 */
+  gap: 8px !important;
+  /* gap-2 */
 }
 
-.bp-nav-list > li.menu-item-has-children:has(.sub-menu .menu-item-has-children) > .sub-menu .sub-menu li {
+.bp-nav-list>li.menu-item-has-children:has(.sub-menu .menu-item-has-children)>.sub-menu .sub-menu li {
   width: 100%;
 }
 
-.bp-nav-list > li.menu-item-has-children:has(.sub-menu .menu-item-has-children) > .sub-menu .sub-menu a {
+.bp-nav-list>li.menu-item-has-children:has(.sub-menu .menu-item-has-children)>.sub-menu .sub-menu a {
   padding: 0 !important;
-  font-size: 14px !important; /* text-sm */
+  font-size: 14px !important;
+  /* text-sm */
   color: #e5e2e1 !important;
   text-transform: none !important;
   font-weight: 500 !important;
   background: transparent !important;
 }
 
-.bp-nav-list > li.menu-item-has-children:has(.sub-menu .menu-item-has-children) > .sub-menu .sub-menu a:hover {
-  color: #ffb3af !important; /* hover:text-primary */
+.bp-nav-list>li.menu-item-has-children:has(.sub-menu .menu-item-has-children)>.sub-menu .sub-menu a:hover {
+  color: #ffb3af !important;
+  /* hover:text-primary */
   background: transparent !important;
 }
 
 /* MOBILE NAV SUBMENU ACCORDION STYLES */
 
-.bp-mobile-nav-list > li.menu-item-has-children > a {
+.bp-mobile-nav-list>li.menu-item-has-children>a {
   display: flex !important;
   justify-content: space-between !important;
   align-items: center !important;
-  border-bottom: 1px solid rgba(93, 63, 61, 0.1) !important; /* border-outline-variant/10 */
-  padding: 12px 0 !important; /* py-3 */
+  border-bottom: 1px solid rgba(93, 63, 61, 0.1) !important;
+  /* border-outline-variant/10 */
+  padding: 12px 0 !important;
+  /* py-3 */
 }
 
 .bp-mobile-nav-list .submenu-toggle {
@@ -336,7 +362,7 @@
   color: #c9c6c5;
 }
 
-.bp-mobile-nav-list li.open > a .submenu-toggle {
+.bp-mobile-nav-list li.open>a .submenu-toggle {
   transform: rotate(180deg) !important;
   color: #ffb3af;
 }
@@ -348,9 +374,12 @@
   transition: max-height 0.3s ease-in-out;
   display: flex;
   flex-direction: column;
-  padding-left: 16px !important; /* pl-4 */
-  margin-top: 8px !important; /* mt-2 */
-  gap: 12px !important; /* gap-3 */
+  padding-left: 16px !important;
+  /* pl-4 */
+  margin-top: 8px !important;
+  /* mt-2 */
+  gap: 12px !important;
+  /* gap-3 */
   list-style: none !important;
 }
 
@@ -359,24 +388,33 @@
 }
 
 .bp-mobile-nav-list .sub-menu a {
-  font-size: 14px !important; /* text-sm */
-  color: #c9c6c5 !important; /* text-secondary */
+  font-size: 14px !important;
+  /* text-sm */
+  color: #c9c6c5 !important;
+  /* text-secondary */
   text-transform: none !important;
-  padding: 6px 0 !important; /* py-1.5 */
+  padding: 6px 0 !important;
+  /* py-1.5 */
   border-bottom: none !important;
 }
 
 /* Second level mobile dropdown (e.g. Products, Services, Repairs nested submenus) */
 .bp-mobile-nav-list .sub-menu .sub-menu {
-  border-left: 1px solid rgba(93, 63, 61, 0.2) !important; /* border-l border-outline-variant/20 */
-  padding-left: 12px !important; /* pl-3 */
-  margin-top: 4px !important; /* mt-1 */
-  gap: 8px !important; /* gap-2 */
+  border-left: 1px solid rgba(93, 63, 61, 0.2) !important;
+  /* border-l border-outline-variant/20 */
+  padding-left: 12px !important;
+  /* pl-3 */
+  margin-top: 4px !important;
+  /* mt-1 */
+  gap: 8px !important;
+  /* gap-2 */
 }
 
 .bp-mobile-nav-list .sub-menu .sub-menu a {
-  font-size: 12px !important; /* text-xs */
-  padding: 4px 0 !important; /* py-1 */
+  font-size: 12px !important;
+  /* text-xs */
+  padding: 4px 0 !important;
+  /* py-1 */
 }
 
 /* CTA */
@@ -741,4 +779,272 @@
 .grid-pattern {
   background-image: radial-gradient(circle, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
   background-size: 24px 24px;
+}
+
+/* ==========================================
+   CONTACT FORM 7 - CONTACT PAGE STYLES 
+   ========================================== */
+#contact-form .wpcf7-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+#contact-form .wpcf7-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  #contact-form .wpcf7-form .form-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+#contact-form .wpcf7-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#contact-form .wpcf7-form label {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+  color: #ef7201;
+  /* Orange primary highlight */
+  display: block;
+}
+
+#contact-form .wpcf7-form input[type="text"],
+#contact-form .wpcf7-form input[type="email"],
+#contact-form .wpcf7-form input[type="tel"],
+#contact-form .wpcf7-form select,
+#contact-form .wpcf7-form textarea {
+  width: 100% !important;
+  background-color: #2b2c2c !important;
+  /* bg-surface-container-high */
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  padding: 0.75rem 1rem !important;
+  font-size: 0.875rem !important;
+  line-height: 1.25rem !important;
+  font-family: 'Inter', sans-serif !important;
+  transition: all 0.3s ease !important;
+  outline: none !important;
+}
+
+#contact-form .wpcf7-form input[type="text"]::placeholder,
+#contact-form .wpcf7-form input[type="email"]::placeholder,
+#contact-form .wpcf7-form input[type="tel"]::placeholder,
+#contact-form .wpcf7-form textarea::placeholder {
+  color: rgba(201, 198, 197, 0.5) !important;
+}
+
+#contact-form .wpcf7-form input[type="text"]:focus,
+#contact-form .wpcf7-form input[type="email"]:focus,
+#contact-form .wpcf7-form input[type="tel"]:focus,
+#contact-form .wpcf7-form select:focus,
+#contact-form .wpcf7-form textarea:focus {
+  border-color: #ef7201 !important;
+  box-shadow: 0 0 0 2px rgba(239, 114, 1, 0.2) !important;
+}
+
+/* Custom select dropdown styled arrow */
+#contact-form .wpcf7-form .select-wrapper {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+#contact-form .wpcf7-form select {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  background-image: none !important;
+  cursor: pointer;
+  padding-right: 2.5rem !important;
+}
+
+#contact-form .wpcf7-form .select-wrapper::after {
+  content: 'expand_more';
+  font-family: 'Material Symbols Outlined';
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #c9c6c5;
+  font-size: 1.25rem;
+  pointer-events: none;
+}
+
+#contact-form .wpcf7-form textarea {
+  height: 8rem !important;
+  resize: vertical;
+}
+
+#contact-form .wpcf7-form input[type="submit"],
+#contact-form .wpcf7-submit {
+  width: 100% !important;
+  background: linear-gradient(180deg, #d90429 0%, #ef7201 100%) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em !important;
+  font-size: 0.875rem !important;
+  padding: 1rem !important;
+  border-radius: 0.75rem !important;
+  border: 0 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 10px 15px -3px rgba(217, 4, 41, 0.2), 0 4px 6px -4px rgba(239, 114, 1, 0.2) !important;
+}
+
+#contact-form .wpcf7-form input[type="submit"]:hover,
+#contact-form .wpcf7-submit:hover {
+  filter: brightness(1.1) !important;
+  box-shadow: 0 10px 20px -3px rgba(217, 4, 41, 0.35), 0 4px 10px -4px rgba(239, 114, 1, 0.35) !important;
+}
+
+#contact-form .wpcf7-form input[type="submit"]:active,
+#contact-form .wpcf7-submit:active {
+  transform: scale(0.98) !important;
+}
+
+/* ==========================================
+   CONTACT FORM 7 - DIAGONAL BG SECTION STYLES 
+   ========================================== */
+.diagonal-bg .wpcf7-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.diagonal-bg .wpcf7-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.diagonal-bg .wpcf7-form label {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+  color: #ffffff;
+  display: block;
+}
+
+.diagonal-bg .wpcf7-form input[type="text"],
+.diagonal-bg .wpcf7-form input[type="email"],
+.diagonal-bg .wpcf7-form input[type="tel"],
+.diagonal-bg .wpcf7-form select,
+.diagonal-bg .wpcf7-form textarea {
+  width: 100% !important;
+  background-color: transparent !important;
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  /* border-bottom: 1px solid rgba(255, 255, 255, 0.4) !important; */
+  border-radius: 0 !important;
+  color: #ffffff !important;
+  padding: 0.5rem !important;
+  font-size: 1rem !important;
+  font-family: 'Inter', sans-serif !important;
+  transition: border-color 0.2s ease !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.diagonal-bg .wpcf7-form input[type="text"]::placeholder,
+.diagonal-bg .wpcf7-form input[type="email"]::placeholder,
+.diagonal-bg .wpcf7-form input[type="tel"]::placeholder,
+.diagonal-bg .wpcf7-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.diagonal-bg .wpcf7-form input[type="text"]:focus,
+.diagonal-bg .wpcf7-form input[type="email"]:focus,
+.diagonal-bg .wpcf7-form input[type="tel"]:focus,
+.diagonal-bg .wpcf7-form select:focus,
+.diagonal-bg .wpcf7-form textarea:focus {
+  border-color: #ffffff !important;
+}
+
+.diagonal-bg .wpcf7-form textarea {
+  height: 8rem !important;
+  resize: none !important;
+}
+
+.diagonal-bg .wpcf7-form input[type="submit"],
+.diagonal-bg .wpcf7-submit {
+  width: 100% !important;
+  background-color: #ffffff !important;
+  color: #d90429 !important;
+  border: 0 !important;
+  padding: 1rem !important;
+  border-radius: 0.75rem !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+  transition: all 0.2s ease !important;
+}
+
+.diagonal-bg .wpcf7-form input[type="submit"]:hover,
+.diagonal-bg .wpcf7-submit:hover {
+  background-color: #f5f5f5 !important;
+  filter: brightness(1.05);
+}
+
+.diagonal-bg .wpcf7-form input[type="submit"]:active,
+.diagonal-bg .wpcf7-submit:active {
+  transform: scale(0.98) !important;
+}
+
+/* ==========================================
+   CONTACT FORM 7 - GLOBAL VALIDATION & NOTICES 
+   ========================================== */
+.wpcf7-form-control-wrap {
+  display: block !important;
+  width: 100% !important;
+}
+
+.wpcf7-not-valid-tip {
+  color: #ff4d4d !important;
+  font-size: 0.75rem !important;
+  margin-top: 0.25rem !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+.wpcf7-response-output {
+  margin: 1.5rem 0 0 0 !important;
+  padding: 1rem !important;
+  border-width: 1px !important;
+  border-style: solid !important;
+  border-radius: 0.5rem !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.875rem !important;
+}
+
+.wpcf7-form.invalid .wpcf7-response-output,
+.wpcf7-form.unaccepted .wpcf7-response-output,
+.wpcf7-form.payment-required .wpcf7-response-output {
+  background-color: rgba(217, 4, 41, 0.1) !important;
+  border-color: rgba(217, 4, 41, 0.4) !important;
+  color: #ffb3af !important;
+}
+
+.wpcf7-form.sent .wpcf7-response-output {
+  background-color: rgba(34, 197, 94, 0.1) !important;
+  border-color: rgba(34, 197, 94, 0.4) !important;
+  color: #a7f3d0 !important;
+}
+
+.wpcf7-spinner {
+  background-color: #ef7201 !important;
+  margin: 0.5rem auto 0 auto !important;
+  display: block !important;
 }

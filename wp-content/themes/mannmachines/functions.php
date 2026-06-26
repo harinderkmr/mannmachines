@@ -218,4 +218,10 @@ function mannmachines_add_menu_arrows($item_output, $item, $depth, $args)
 }
 add_filter('walker_nav_menu_start_el', 'mannmachines_add_menu_arrows', 10, 4);
 
+/**
+ * Disable Contact Form 7 automatic paragraph formatting (wpcf7_autop)
+ */
+add_filter('wpcf7_autop_or_not', '__return_false');
+
+
 
