@@ -52,7 +52,7 @@ if (!empty($global_industries_list) && is_array($global_industries_list)):
 									class="material-symbols-outlined text-primary-container text-3xl mb-3 group-hover:text-white block"><?= esc_html($ind['icon']); ?></span>
 							<?php endif; ?>
 							<h3
-								class="font-headline-md text-sm lg:text-xs xl:text-sm 2xl:text-base uppercase mb-4 tracking-normal text-white group-hover:text-white">
+								class="font-headline-md text-sm lg:text-xs xl:text-sm 2xl:text-base uppercase mb-4 tracking-normal group-hover:text-white">
 								<?= esc_html($ind['title']); ?>
 							</h3>
 							<?php if (!empty($ind['description'])): ?>

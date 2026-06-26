@@ -5,15 +5,15 @@
  * @package MannMachines
  */
 
-get_header();
+get_header('two');
 
 // Fetch Hero Fields
-$hero_badge         = get_field('contact_hero_badge') ?: 'CONTACT MANN HYDRAULICS';
-$hero_title         = get_field('contact_hero_title') ?: 'GET IN TOUCH';
+$hero_badge = get_field('contact_hero_badge') ?: 'CONTACT MANN HYDRAULICS';
+$hero_title = get_field('contact_hero_title') ?: 'GET IN TOUCH';
 $hero_colored_title = get_field('contact_hero_colored_title') ?: 'WITH OUR TEAM';
-$hero_description   = get_field('contact_hero_description') ?: 'Whether you need hydraulic cylinder services, CNC machining, fabrication, custom manufacturing, or quality inspection, our team is ready to discuss your project requirements.';
+$hero_description = get_field('contact_hero_description') ?: 'Whether you need hydraulic cylinder services, CNC machining, fabrication, custom manufacturing, or quality inspection, our team is ready to discuss your project requirements.';
 
-$hero_bg_field      = get_field('contact_hero_background');
+$hero_bg_field = get_field('contact_hero_background');
 if (!empty($hero_bg_field)) {
 	$hero_bg_url = is_array($hero_bg_field) ? $hero_bg_field['url'] : $hero_bg_field;
 	$hero_bg_alt = is_array($hero_bg_field) && !empty($hero_bg_field['alt']) ? $hero_bg_field['alt'] : 'Mann Hydraulics Workshop';
@@ -23,14 +23,14 @@ if (!empty($hero_bg_field)) {
 }
 
 // Fetch Contact Cards
-$info_phone      = get_field('contact_info_phone') ?: '905-488-MANN (6266)';
+$info_phone = get_field('contact_info_phone') ?: '905-488-MANN (6266)';
 $info_phone_link = get_field('contact_info_phone_link') ?: 'tel:905-488-6266';
-$info_email      = get_field('contact_info_email') ?: 'sales@mannhydraulics.com';
-$info_location   = get_field('contact_info_location') ?: "245 Advanced Blvd,\nBrampton, Ontario L6T 4J2";
+$info_email = get_field('contact_info_email') ?: 'sales@mannhydraulics.com';
+$info_location = get_field('contact_info_location') ?: "245 Advanced Blvd,\nBrampton, Ontario L6T 4J2";
 
 // Fetch Form Fields
-$form_title     = get_field('contact_form_title') ?: 'SEND A MESSAGE';
-$form_subtitle  = get_field('contact_form_subtitle') ?: 'Fill out the form below and we will get back to you shortly.';
+$form_title = get_field('contact_form_title') ?: 'SEND A MESSAGE';
+$form_subtitle = get_field('contact_form_subtitle') ?: 'Fill out the form below and we will get back to you shortly.';
 $form_shortcode = get_field('contact_form_shortcode');
 
 // Fetch Why Work With Us Fields
@@ -41,8 +41,8 @@ if (have_rows('contact_why_features')) {
 	while (have_rows('contact_why_features')) {
 		the_row();
 		$why_features[] = [
-			'icon'        => get_sub_field('icon') ?: 'check_circle',
-			'title'       => get_sub_field('title'),
+			'icon' => get_sub_field('icon') ?: 'check_circle',
+			'title' => get_sub_field('title'),
 			'description' => get_sub_field('description'),
 		];
 	}
@@ -50,33 +50,33 @@ if (have_rows('contact_why_features')) {
 	// Fallback to defaults matching the HTML design exactly
 	$why_features = [
 		[
-			'icon'        => 'check_circle',
-			'title'       => '40+ Years Experience',
+			'icon' => 'check_circle',
+			'title' => '40+ Years Experience',
 			'description' => 'Four decades of industry-leading expertise.',
 		],
 		[
-			'icon'        => 'check_circle',
-			'title'       => 'Precision Manufacturing',
+			'icon' => 'check_circle',
+			'title' => 'Precision Manufacturing',
 			'description' => 'High-tolerance machining and fabrication.',
 		],
 		[
-			'icon'        => 'check_circle',
-			'title'       => 'Certified Quality',
+			'icon' => 'check_circle',
+			'title' => 'Certified Quality',
 			'description' => 'Rigorous inspection and verification.',
 		],
 		[
-			'icon'        => 'check_circle',
-			'title'       => 'Fast Turnaround',
+			'icon' => 'check_circle',
+			'title' => 'Fast Turnaround',
 			'description' => 'Efficient project planning and delivery.',
 		],
 		[
-			'icon'        => 'check_circle',
-			'title'       => 'Custom Engineering',
+			'icon' => 'check_circle',
+			'title' => 'Custom Engineering',
 			'description' => 'Tailored systems built to your specs.',
 		],
 		[
-			'icon'        => 'check_circle',
-			'title'       => 'North America Wide',
+			'icon' => 'check_circle',
+			'title' => 'North America Wide',
 			'description' => 'Seamless service across US and Canada.',
 		],
 	];
@@ -86,54 +86,70 @@ if (have_rows('contact_why_features')) {
 <main id="primary" class="site-main">
 
 	<!-- Hero Section -->
-	<section class="relative min-h-[60vh] w-full flex items-center justify-start px-margin-mobile md:px-margin-desktop pt-32 pb-20 overflow-hidden">
+	<section
+		class="relative min-h-[60vh] w-full flex items-center justify-start px-margin-mobile md:px-margin-desktop pt-32 pb-20 overflow-hidden">
 		<div class="absolute inset-0 z-0">
-			<img id="contact-hero-img" class="w-full h-full object-cover opacity-30 mix-blend-luminosity transition-transform duration-300 ease-out" src="<?= esc_url($hero_bg_url); ?>" alt="<?= esc_attr($hero_bg_alt); ?>" />
+			<img id="contact-hero-img"
+				class="w-full h-full object-cover opacity-30 mix-blend-luminosity transition-transform duration-300 ease-out"
+				src="<?= esc_url($hero_bg_url); ?>" alt="<?= esc_attr($hero_bg_alt); ?>" />
 			<div class="absolute inset-0 bg-gradient-to-r from-background via-background/90 to-transparent z-10"></div>
 		</div>
 		<div class="relative z-20 max-w-4xl w-full">
-			<nav class="flex items-center gap-3 font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant mb-6">
-				<a class="hover:text-primary transition-colors text-on-surface no-underline" href="<?= esc_url(home_url('/')); ?>">Home</a>
+			<nav
+				class="flex items-center gap-3 font-label-caps text-label-caps uppercase tracking-widest text-on-surface-variant mb-6">
+				<a class="hover:text-primary transition-colors text-on-surface no-underline"
+					href="<?= esc_url(home_url('/')); ?>">Home</a>
 				<span>&gt;</span>
 				<span class="text-primary cursor-default">Contact Us</span>
 			</nav>
-			<span class="font-label-caps text-xs text-[#ef7201] tracking-widest uppercase font-bold block mb-3"><?= esc_html($hero_badge); ?></span>
+			<span
+				class="font-label-caps text-xs text-[#ef7201] tracking-widest uppercase font-bold block mb-3"><?= esc_html($hero_badge); ?></span>
 			<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase leading-tight mb-6">
 				<?= esc_html($hero_title); ?> <span class="text-[#ef7201]"><?= esc_html($hero_colored_title); ?></span>
 			</h1>
-			<p class="font-body-lg text-body-lg text-secondary max-w-2xl border-l-4 pl-6 mb-8" style="border-image: linear-gradient(180deg, #d90429 0%, #ef7201 100%) 1;">
+			<p class="font-body-lg text-body-lg text-secondary max-w-2xl border-l-4 pl-6 mb-8"
+				style="border-image: linear-gradient(180deg, #d90429 0%, #ef7201 100%) 1;">
 				<?= esc_html($hero_description); ?>
 			</p>
 		</div>
 	</section>
 
 	<!-- Contact Information Section -->
-	<section class="bg-[#1b1c1c] text-white py-16 px-margin-mobile md:px-margin-desktop border-t border-outline-variant/30">
+	<section
+		class="bg-[#1b1c1c] text-white py-16 px-margin-mobile md:px-margin-desktop border-t border-outline-variant/30">
 		<div class="max-w-[1280px] mx-auto w-full">
 			<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 				<!-- Phone -->
-				<div class="bg-surface-container border border-outline-variant/40 p-8 flex flex-col items-center text-center group hover:border-primary/50 transition-all duration-300">
-					<div class="w-16 h-16 rounded-full bg-[#d90429]/10 border border-[#d90429]/30 flex items-center justify-center text-primary-container mb-6 group-hover:bg-[#d90429]/20 transition-all">
+				<div
+					class="bg-surface-container border border-outline-variant/40 p-8 flex flex-col items-center text-center group hover:border-primary/50 transition-all duration-300">
+					<div
+						class="w-16 h-16 rounded-full bg-[#d90429]/10 border border-[#d90429]/30 flex items-center justify-center text-primary-container mb-6 group-hover:bg-[#d90429]/20 transition-all">
 						<span class="material-symbols-outlined text-3xl text-primary">call</span>
 					</div>
 					<span class="font-label-caps text-xs text-primary tracking-widest uppercase mb-2">PHONE</span>
 					<h3 class="font-headline-md text-lg uppercase mb-3 text-white">Call Our Team</h3>
-					<a href="<?= esc_url($info_phone_link); ?>" class="font-body-lg text-secondary hover:text-white transition-colors no-underline"><?= esc_html($info_phone); ?></a>
+					<a href="<?= esc_url($info_phone_link); ?>"
+						class="font-body-lg text-secondary hover:text-white transition-colors no-underline"><?= esc_html($info_phone); ?></a>
 				</div>
 
 				<!-- Email -->
-				<div class="bg-surface-container border border-outline-variant/40 p-8 flex flex-col items-center text-center group hover:border-primary/50 transition-all duration-300">
-					<div class="w-16 h-16 rounded-full bg-[#ef7201]/10 border border-[#ef7201]/30 flex items-center justify-center text-[#ef7201] mb-6 group-hover:bg-[#ef7201]/20 transition-all">
+				<div
+					class="bg-surface-container border border-outline-variant/40 p-8 flex flex-col items-center text-center group hover:border-primary/50 transition-all duration-300">
+					<div
+						class="w-16 h-16 rounded-full bg-[#ef7201]/10 border border-[#ef7201]/30 flex items-center justify-center text-[#ef7201] mb-6 group-hover:bg-[#ef7201]/20 transition-all">
 						<span class="material-symbols-outlined text-3xl text-[#ef7201]">mail</span>
 					</div>
 					<span class="font-label-caps text-xs text-[#ef7201] tracking-widest uppercase mb-2">EMAIL</span>
 					<h3 class="font-headline-md text-lg uppercase mb-3 text-white">Send an Inquiry</h3>
-					<a href="mailto:<?= esc_attr($info_email); ?>" class="font-body-lg text-secondary hover:text-white transition-colors break-all no-underline"><?= esc_html($info_email); ?></a>
+					<a href="mailto:<?= esc_attr($info_email); ?>"
+						class="font-body-lg text-secondary hover:text-white transition-colors break-all no-underline"><?= esc_html($info_email); ?></a>
 				</div>
 
 				<!-- Location -->
-				<div class="bg-surface-container border border-outline-variant/40 p-8 flex flex-col items-center text-center group hover:border-primary/50 transition-all duration-300">
-					<div class="w-16 h-16 rounded-full bg-[#d90429]/10 border border-[#d90429]/30 flex items-center justify-center text-primary-container mb-6 group-hover:bg-[#d90429]/20 transition-all">
+				<div
+					class="bg-surface-container border border-outline-variant/40 p-8 flex flex-col items-center text-center group hover:border-primary/50 transition-all duration-300">
+					<div
+						class="w-16 h-16 rounded-full bg-[#d90429]/10 border border-[#d90429]/30 flex items-center justify-center text-primary-container mb-6 group-hover:bg-[#d90429]/20 transition-all">
 						<span class="material-symbols-outlined text-3xl text-primary">location_on</span>
 					</div>
 					<span class="font-label-caps text-xs text-primary tracking-widest uppercase mb-2">LOCATION</span>
@@ -209,7 +225,8 @@ if (have_rows('contact_why_features')) {
 										<option value="quality-inspection">Quality Inspection</option>
 										<option value="other">Other</option>
 									</select>
-									<div class="absolute inset-y-0 right-0 flex items-center px-4 pointer-events-none text-secondary">
+									<div
+										class="absolute inset-y-0 right-0 flex items-center px-4 pointer-events-none text-secondary">
 										<span class="material-symbols-outlined text-lg">expand_more</span>
 									</div>
 								</div>
@@ -233,16 +250,21 @@ if (have_rows('contact_why_features')) {
 					<div>
 						<div class="flex items-stretch gap-4 mb-6">
 							<div class="w-1.5 orange-red-gradient rounded-full"></div>
-							<h3 class="font-headline-md text-xl text-[#68000e] uppercase font-bold"><?= esc_html($why_title); ?></h3>
+							<h3 class="font-headline-md text-xl text-[#68000e] uppercase font-bold">
+								<?= esc_html($why_title); ?></h3>
 						</div>
 
 						<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 							<?php foreach ($why_features as $feature): ?>
-								<div class="flex items-start gap-3 bg-[#f7f9fb] p-5 border border-neutral-200 hover:border-[#ef7201]/30 transition-all duration-300">
-									<span class="material-symbols-outlined text-[#d90429] mt-0.5"><?= esc_html($feature['icon']); ?></span>
+								<div
+									class="flex items-start gap-3 bg-[#f7f9fb] p-5 border border-neutral-200 hover:border-[#ef7201]/30 transition-all duration-300">
+									<span
+										class="material-symbols-outlined text-[#d90429] mt-0.5"><?= esc_html($feature['icon']); ?></span>
 									<div>
-										<h4 class="font-bold text-neutral-800 text-sm"><?= esc_html($feature['title']); ?></h4>
-										<p class="text-neutral-500 text-xs mt-1"><?= esc_html($feature['description']); ?></p>
+										<h4 class="font-bold text-neutral-800 text-sm"><?= esc_html($feature['title']); ?>
+										</h4>
+										<p class="text-neutral-500 text-xs mt-1"><?= esc_html($feature['description']); ?>
+										</p>
 									</div>
 								</div>
 							<?php endforeach; ?>

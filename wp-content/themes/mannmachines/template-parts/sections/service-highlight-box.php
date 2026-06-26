@@ -17,6 +17,9 @@ switch ($padding_top) {
 	case 'none':
 		$padding_class .= ' pt-0';
 		break;
+	case '3rem':
+		$padding_class .= ' pt-[3rem]';
+		break;
 	case 'small':
 		$padding_class .= ' pt-[60px]';
 		break;
@@ -34,6 +37,9 @@ switch ($padding_top) {
 switch ($padding_bottom) {
 	case 'none':
 		$padding_class .= ' pb-0';
+		break;
+	case '3rem':
+		$padding_class .= ' pb-[3rem]';
 		break;
 	case 'small':
 		$padding_class .= ' pb-[60px]';
@@ -75,7 +81,8 @@ if (!empty($text)):
 	<?php if ($style_mode === 'dark'): ?>
 		<section class="bg-surface px-margin-mobile md:px-margin-desktop <?= esc_attr(trim($padding_class)); ?>">
 			<div class="max-w-[1280px] mx-auto w-full">
-				<div class="p-8 border border-outline-variant/30 relative overflow-hidden group shadow-xl <?= esc_attr($bg_class); ?>"<?= $bg_style; ?>>
+				<div class="p-8 border border-outline-variant/30 relative overflow-hidden group shadow-xl <?= esc_attr($bg_class); ?>"
+					<?= $bg_style; ?>>
 					<?php if ($left_border): ?>
 						<div class="absolute left-0 top-0 w-1.5 h-full bg-gradient-to-b from-[#d90429] to-[#ef7201]"></div>
 					<?php endif; ?>
@@ -88,11 +95,12 @@ if (!empty($text)):
 	<?php else: // light mode ?>
 		<section class="bg-white px-margin-mobile md:px-margin-desktop text-black <?= esc_attr(trim($padding_class)); ?>">
 			<div class="max-w-[1280px] mx-auto w-full">
-				<div class="p-8 border border-neutral-200 relative overflow-hidden group shadow-sm <?= esc_attr($bg_class); ?>"<?= $bg_style; ?>>
+				<div class="p-8 border border-neutral-200 relative overflow-hidden group shadow-sm <?= esc_attr($bg_class); ?>"
+					<?= $bg_style; ?>>
 					<?php if ($left_border): ?>
 						<div class="absolute left-0 top-0 w-1.5 h-full orange-red-gradient"></div>
 					<?php endif; ?>
-					<p class="font-body-lg text-body-lg text-neutral-700 leading-relaxed font-medium">
+					<p class="font-body-lg text-body-lg text-surface-container-highest leading-relaxed">
 						<?= wp_kses_post($text); ?>
 					</p>
 				</div>

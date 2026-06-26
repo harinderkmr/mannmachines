@@ -184,8 +184,25 @@ if (function_exists('acf_add_options_page')) {
 	acf_add_options_page();
 }
 
-// Load programmatic ACF registrations
-// require get_template_directory() . '/inc/acf-fields.php';
+// Save ACF fields to JSON
+add_filter('acf/settings/save_json', function($path) {
+	return get_stylesheet_directory() . '/acf-json';
+});
+
+// Load ACF fields from JSON
+add_filter('acf/settings/load_json', function($paths) {
+	unset($paths[0]); // remove default path
+	$paths[] = get_stylesheet_directory() . '/acf-json';
+	return $paths;
+});
+
+// Programmatic ACF registrations are disabled to allow editing fields in the ACF plugin UI.
+// The fields are synced and loaded automatically via the local JSON files in the /acf-json directory.
+/*
+if (function_exists('acf_add_local_field_group')) {
+	require get_template_directory() . '/inc/acf-fields.php';
+}
+*/
 
 
 /**

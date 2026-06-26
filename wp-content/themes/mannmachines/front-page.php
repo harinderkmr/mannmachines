@@ -1,6 +1,6 @@
 <?php
 
-get_header();
+get_header('two');
 
 if (
     have_rows(
@@ -20,7 +20,7 @@ if (
 
             'template-parts/sections/' .
 
-                get_row_layout()
+            get_row_layout()
 
         );
 

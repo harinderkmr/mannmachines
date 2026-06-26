@@ -74,7 +74,7 @@ if (!empty($items) && is_array($items)):
                         <div
                             class="my-8 p-8 bg-surface-container border border-outline-variant/30 <?= esc_attr($border_class); ?>">
                             <?php if (!empty($title)): ?>
-                                <h3 class="font-headline-md text-headline-md text-white mb-6 uppercase"><?= esc_html($title); ?>
+                                <h3 class="font-headline-md text-headline-md text-[#68000e] mb-6 uppercase"><?= esc_html($title); ?>
                                 </h3>
                             <?php endif; ?>
                             <ul class="<?= esc_attr($grid_class); ?> font-body-lg text-white">
@@ -100,27 +100,25 @@ if (!empty($items) && is_array($items)):
         <section class="bg-white text-black px-margin-mobile md:px-margin-desktop <?= esc_attr(trim($padding_class)); ?>">
             <div class="max-w-[1280px] mx-auto w-full">
                 <div>
-                    <div class="space-y-6">
-                        <div class="my-8 mt-0 mb-0 p-8 bg-[#f7f9fb] border border-neutral-200  <?= esc_attr($border_class); ?>">
-                            <?php if (!empty($title)): ?>
-                                <h3 class="font-headline-md text-headline-md text-[#68000e] mb-6 uppercase"><?= esc_html($title); ?>
-                                </h3>
-                            <?php endif; ?>
-                            <ul class="<?= esc_attr($grid_class); ?> font-body-lg text-surface-container-highest">
-                                <?php foreach ($items as $row):
-                                    $icon = !empty($row['icon']) ? $row['icon'] : 'check_circle';
-                                    $text = $row['text'] ?? '';
-                                    if (empty($text))
-                                        continue;
-                                    ?>
-                                    <li class="flex items-start gap-3">
-                                        <span
-                                            class="material-symbols-outlined text-[#ef7201] mt-1 text-xl"><?= esc_html($icon); ?></span>
-                                        <span><?= esc_html($text); ?></span>
-                                    </li>
-                                <?php endforeach; ?>
-                            </ul>
-                        </div>
+                    <div class="my-0 p-6 bg-[#f7f9fb] border border-neutral-200  <?= esc_attr($border_class); ?>">
+                        <?php if (!empty($title)): ?>
+                            <h3 class="font-headline-md text-headline-md text-[#68000e] mb-6 uppercase"><?= esc_html($title); ?>
+                            </h3>
+                        <?php endif; ?>
+                        <ul class="<?= esc_attr($grid_class); ?> font-body-lg text-surface-container-highest font-semibold">
+                            <?php foreach ($items as $row):
+                                $icon = !empty($row['icon']) ? $row['icon'] : 'check_circle';
+                                $text = $row['text'] ?? '';
+                                if (empty($text))
+                                    continue;
+                                ?>
+                                <li class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-[#d90429]"><?= esc_html($icon); ?></span>
+                                    <span><?= esc_html($text); ?></span>
+                                </li>
+                            <?php endforeach; ?>
+                        </ul>
+
                     </div>
                 </div>
             </div>

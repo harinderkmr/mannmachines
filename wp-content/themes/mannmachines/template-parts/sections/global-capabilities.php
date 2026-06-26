@@ -43,9 +43,10 @@ if (!empty($capabilities) && is_array($capabilities)):
 					$card_attr = $has_link ? ' href="' . esc_url($prod['link']) . '"' : '';
 					$card_id = 'capability-' . sanitize_title($prod['title']);
 					?>
-					<<?= $card_tag . $card_attr; ?> id="<?= esc_attr($card_id); ?>" class="bg-surface-container border border-outline-variant p-6
-						hover:bg-gradient-to-b hover:from-[#d90429] hover:to-[#ef7201] hover:border-transparent group
-						transition-all duration-300 flex flex-col justify-between h-full min-h-[300px] no-underline">
+					<<?= $card_tag . $card_attr; ?> id="<?= esc_attr($card_id); ?>" class="bg-surface-container border
+				border-outline-variant p-6
+				hover:bg-gradient-to-b hover:from-[#d90429] hover:to-[#ef7201] hover:border-transparent group
+				transition-all duration-300 flex flex-col justify-between h-full min-h-[300px] no-underline">
 						<div>
 							<?php if (!empty($prod['icon'])): ?>
 								<span
@@ -53,7 +54,8 @@ if (!empty($capabilities) && is_array($capabilities)):
 									<?= esc_html($prod['icon']); ?>
 								</span>
 							<?php endif; ?>
-							<h3 class="font-headline-md text-sm lg:text-xs xl:text-sm 2xl:text-base uppercase mb-4 tracking-normal text-white group-hover:text-white">
+							<h3
+								class="font-headline-md text-sm lg:text-xs xl:text-sm 2xl:text-base uppercase mb-4 tracking-normal group-hover:text-white">
 								<?= esc_html($prod['title']); ?>
 							</h3>
 							<?php if (!empty($prod['description'])): ?>

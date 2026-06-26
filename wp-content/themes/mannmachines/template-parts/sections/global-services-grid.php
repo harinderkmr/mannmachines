@@ -22,7 +22,7 @@ $services = get_field('global_services_list', 'option');
 
 if (!empty($services)):
 	?>
-	<section class="bg-surface py-section-padding px-margin-mobile md:px-margin-desktop">
+	<section id="services-range" class="bg-surface py-section-padding px-margin-mobile md:px-margin-desktop">
 		<div class="max-w-[1280px] mx-auto w-full">
 			<div class="mb-stack-lg flex justify-between items-end">
 				<div>
@@ -30,7 +30,7 @@ if (!empty($services)):
 						<span
 							class="font-label-caps text-label-caps text-[#ef7201] block mb-2"><?= esc_html($subtitle); ?></span>
 					<?php endif; ?>
-					<h2 class="font-headline-lg text-headline-lg uppercase m-0 text-white">
+					<h2 class="font-headline-lg text-headline-lg uppercase text-white">
 						<?= esc_html($title); ?>
 					</h2>
 				</div>
@@ -42,10 +42,14 @@ if (!empty($services)):
 					$has_link = !empty($service['link']);
 					$card_tag = $has_link ? 'a' : 'div';
 					$card_attr = $has_link ? ' href="' . esc_url($service['link']) . '"' : '';
+					$card_id = !empty($service['title']) ? 'service-' . sanitize_title($service['title']) : '';
+					if (!empty($card_id)) {
+						$card_attr .= ' id="' . esc_attr($card_id) . '"';
+					}
 					?>
-					<<?= $card_tag . $card_attr; ?> class="bg-surface-container border border-outline-variant p-6 sm:p-8
+					<<?= $card_tag . $card_attr; ?> class="bg-surface-container border border-outline-variant p-6
 						hover:bg-gradient-to-b hover:from-[#d90429] hover:to-[#ef7201] hover:border-transparent group
-						transition-all duration-300 flex flex-col justify-between h-full min-h-[250px] no-underline">
+						transition-all duration-300 flex flex-col justify-between h-full min-h-[300px] no-underline">
 						<div>
 							<?php if (!empty($service['icon'])): ?>
 								<span
@@ -53,20 +57,15 @@ if (!empty($services)):
 									<?= esc_html($service['icon']); ?>
 								</span>
 							<?php endif; ?>
-							<h3 class="font-headline-md text-headline-md uppercase mb-4 text-white group-hover:text-white">
+							<h3 class="font-headline-md text-sm lg:text-xs xl:text-sm 2xl:text-base uppercase mb-4 tracking-normal whitespace-nowrap text-white group-hover:text-white">
 								<?= esc_html($service['title']); ?>
 							</h3>
 							<?php if (!empty($service['description'])): ?>
-								<p class="font-body-md text-body-md text-tertiary group-hover:text-white mb-6">
+								<p class="font-body-md text-sm text-tertiary group-hover:text-white leading-relaxed">
 									<?= esc_html($service['description']); ?>
 								</p>
 							<?php endif; ?>
 						</div>
-						<?php if ($has_link): ?>
-							<div class="flex justify-end opacity-0 group-hover:opacity-100 transition-opacity mt-auto">
-								<span class="material-symbols-outlined text-white text-2xl">arrow_outward</span>
-							</div>
-						<?php endif; ?>
 					</<?= $card_tag; ?>>
 				<?php endforeach; ?>
 			</div>

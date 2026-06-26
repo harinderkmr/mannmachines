@@ -1694,24 +1694,49 @@
                             "append": ""
                         },
                         {
-                            "key": "field_about_content_content",
-                            "label": "Content",
-                            "name": "content",
+                            "key": "field_6a3cfeb29c1ca",
+                            "label": "Paragraphs",
+                            "name": "paragraphs",
                             "aria-label": "",
-                            "type": "wysiwyg",
+                            "type": "repeater",
                             "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
+                            "required": 0,
+                            "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
                                 "class": "",
                                 "id": ""
                             },
-                            "tabs": "visual",
-                            "toolbar": "basic",
-                            "media_upload": 1,
-                            "default_value": "",
-                            "delay": 0
+                            "layout": "block",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "",
+                            "button_label": "Add Row",
+                            "rows_per_page": 20,
+                            "sub_fields": [
+                                {
+                                    "key": "field_6a3cfeb29c1cb",
+                                    "label": "Paragraph Text",
+                                    "name": "paragraph",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 1,
+                                    "rows": 3,
+                                    "placeholder": "",
+                                    "new_lines": "",
+                                    "parent_repeater": "field_6a3cfeb29c1ca"
+                                }
+                            ]
                         },
                         {
                             "key": "field_about_content_stat_1_number",
@@ -2805,6 +2830,8 @@
                             "choices": {
                                 "default": "Default (120px)",
                                 "none": "None (0px)",
+                                "extra small": "2rem",
+                                "3rem": "3rem",
                                 "small": "Small (60px)",
                                 "medium": "Medium (80px)",
                                 "large": "Large (160px)"
@@ -2837,6 +2864,8 @@
                             "choices": {
                                 "default": "Default (120px)",
                                 "none": "None (0px)",
+                                "extra small": "2rem",
+                                "3rem": "3rem",
                                 "small": "Small (60px)",
                                 "medium": "Medium (80px)",
                                 "large": "Large (160px)"
@@ -2851,6 +2880,27 @@
                             "placeholder": "",
                             "create_options": 0,
                             "save_options": 0
+                        },
+                        {
+                            "key": "field_6a3d2f61ad278",
+                            "label": "left_border",
+                            "name": "left_border",
+                            "aria-label": "",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "message": "",
+                            "default_value": 0,
+                            "allow_in_bindings": 0,
+                            "ui_on_text": "",
+                            "ui_off_text": "",
+                            "ui": 1
                         },
                         {
                             "key": "field_single_img_blk_title",
@@ -2943,23 +2993,69 @@
                             "aria-label": "",
                             "type": "image",
                             "instructions": "",
-                            "required": false,
-                            "conditional_logic": false,
+                            "required": 0,
+                            "conditional_logic": 0,
                             "wrapper": {
-                                "width": "",
+                                "width": "50",
                                 "class": "",
                                 "id": ""
                             },
                             "return_format": "array",
-                            "preview_size": "medium",
                             "library": "all",
-                            "min_width": 0,
-                            "min_height": 0,
-                            "min_size": 0,
-                            "max_width": 0,
-                            "max_height": 0,
-                            "max_size": 0,
-                            "mime_types": ""
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "allow_in_bindings": 1,
+                            "preview_size": "medium"
+                        },
+                        {
+                            "key": "field_6a3e193d5e82a",
+                            "label": "big_img",
+                            "name": "big_img",
+                            "aria-label": "",
+                            "type": "true_false",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "19",
+                                "class": "",
+                                "id": ""
+                            },
+                            "message": "Turn on for Big image",
+                            "default_value": 0,
+                            "allow_in_bindings": 0,
+                            "ui_on_text": "",
+                            "ui_off_text": "",
+                            "ui": 1
+                        },
+                        {
+                            "key": "field_6a3e34d763e14",
+                            "label": "inset_image_position",
+                            "name": "inset_image_position",
+                            "aria-label": "",
+                            "type": "button_group",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "right": "Right",
+                                "left": "Left"
+                            },
+                            "default_value": "right",
+                            "return_format": "value",
+                            "allow_null": 0,
+                            "allow_in_bindings": 0,
+                            "layout": "horizontal"
                         },
                         {
                             "key": "field_single_img_blk_caption",
@@ -4487,6 +4583,7 @@
                             "choices": {
                                 "default": "Default (120px)",
                                 "none": "None (0px)",
+                                "3rem": "3rem",
                                 "small": "Small (60px)",
                                 "medium": "Medium (80px)",
                                 "large": "Large (160px)"
@@ -4519,6 +4616,7 @@
                             "choices": {
                                 "default": "Default (120px)",
                                 "none": "None (0px)",
+                                "3rem": "3rem",
                                 "small": "Small (60px)",
                                 "medium": "Medium (80px)",
                                 "large": "Large (160px)"
@@ -5657,5 +5755,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1782210162
+    "modified": 1782461720
 }

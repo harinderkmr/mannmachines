@@ -30,7 +30,7 @@ if (!empty($list)):
 	<?php if ($style_mode === 'light'): ?>
 		<section class="bg-white text-black py-section-padding px-margin-mobile md:px-margin-desktop pt-0">
 			<div class="max-w-[1280px] mx-auto w-full">
-				<div class="p-6 bg-[#f7f9fb] border border-neutral-200 clear-both text-black">
+				<div class="p-6 mb-8 bg-[#f7f9fb] border border-neutral-200 clear-both text-black">
 					<?php if (!empty($title)): ?>
 						<h3 class="font-headline-md text-headline-md text-[#68000e] mb-6 uppercase"><?= esc_html($title); ?></h3>
 					<?php endif; ?>
@@ -45,7 +45,8 @@ if (!empty($list)):
 							<div class="<?= $col_span_class; ?>">
 								<?php if (!empty($app['title'])): ?>
 									<h4 class="font-semibold text-black uppercase tracking-wide mb-1 text-sm">
-										<?= esc_html($app['title']); ?></h4>
+										<?= esc_html($app['title']); ?>
+									</h4>
 								<?php endif; ?>
 								<?php if (!empty($app['description'])): ?>
 									<p class="leading-relaxed text-sm text-neutral-600"><?= esc_html($app['description']); ?></p>
@@ -65,7 +66,8 @@ if (!empty($list)):
 						<span class="font-label-caps text-label-caps text-[#ef7201] block mb-2">OPERATING ENVIRONMENTS</span>
 						<?php if (!empty($title)): ?>
 							<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg uppercase m-0 text-white">
-								<?= esc_html($title); ?></h2>
+								<?= esc_html($title); ?>
+							</h2>
 						<?php endif; ?>
 					</div>
 					<div class="hidden md:block w-1/3 h-[2px] bg-outline-variant mb-4"></div>
@@ -89,9 +91,11 @@ if (!empty($list)):
 								<span
 									class="material-symbols-outlined text-primary-container text-4xl mb-6 group-hover:text-white block"><?= esc_html($app['icon']); ?></span>
 								<h3 class="font-headline-md text-xl uppercase mb-3 text-white group-hover:text-white">
-									<?= esc_html($app['title']); ?></h3>
+									<?= esc_html($app['title']); ?>
+								</h3>
 								<p class="font-body-md text-sm text-tertiary group-hover:text-white/90">
-									<?= esc_html($app['description']); ?></p>
+									<?= esc_html($app['description']); ?>
+								</p>
 							</div>
 							<div class="flex justify-end opacity-0 group-hover:opacity-100 transition-opacity mt-auto">
 								<span class="material-symbols-outlined text-white text-2xl">arrow_outward</span>

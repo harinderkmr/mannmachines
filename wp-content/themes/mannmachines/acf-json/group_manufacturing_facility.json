@@ -1,279 +1,230 @@
 {
     "key": "group_manufacturing_facility",
-    "title": "Manufacturing Facility Details",
+    "title": "Manufacturing Facility Fields",
     "fields": [
         {
             "key": "field_mf_hero_title",
-            "label": "Hero Title",
+            "label": "Hero Title (White Part)",
             "name": "hero_title",
             "type": "text",
-            "instructions": "Leave blank to fall back to default title ('Manufacturing Facility')"
+            "instructions": "Standard white text for the page title.",
+            "required": 0,
+            "default_value": ""
+        },
+        {
+            "key": "field_mf_hero_colored_title",
+            "label": "Hero Title (Colored Part)",
+            "name": "hero_colored_title",
+            "type": "text",
+            "instructions": "The orange-colored text for the page title.",
+            "required": 0,
+            "default_value": "Manufacturing Facility"
         },
         {
             "key": "field_mf_hero_description",
             "label": "Hero Description",
             "name": "hero_description",
             "type": "textarea",
-            "rows": 3,
-            "instructions": "Leave blank to fall back to default subtitle"
+            "instructions": "Description paragraph below the title in the hero section.",
+            "required": 0,
+            "default_value": "State-of-the-Art Precision Machinery & Infrastructure Upgrades.",
+            "rows": 2
         },
         {
             "key": "field_mf_hero_background",
             "label": "Hero Background Image",
             "name": "hero_background",
             "type": "image",
-            "return_format": "array"
+            "instructions": "Background image for the hero section.",
+            "required": 0,
+            "return_format": "array",
+            "preview_size": "medium"
         },
         {
-            "key": "field_mf_machines",
-            "label": "Machines & Lists Grid",
-            "name": "machines",
-            "type": "repeater",
-            "layout": "block",
-            "button_label": "Add Machine / Grid Item",
-            "sub_fields": [
-                {
-                    "key": "field_mf_machine_type",
-                    "label": "Layout Type",
-                    "name": "type",
-                    "type": "select",
-                    "choices": {
-                        "machine": "Standard Machine Card",
-                        "detailed_machine": "Detailed Machine Card (Single Spec Col + Desc)",
-                        "double_machine": "Double Machine Card (Two Columns)",
-                        "lathes_list": "Lathes Lists Block (Bullet lists)",
-                        "boring_mill": "Boring Mill Layout (Desc + Right Specs Col)",
-                        "surface_grinder": "Surface Grinder Layout"
-                    },
-                    "default_value": "machine",
-                    "return_format": "value"
-                },
-                {
-                    "key": "field_mf_machine_title",
-                    "label": "Title",
-                    "name": "title",
-                    "type": "text",
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "!=",
-                                "value": "lathes_list"
-                            }
-                        ]
-                    ]
-                },
-                {
-                    "key": "field_mf_machine_subtitle",
-                    "label": "Subtitle",
-                    "name": "subtitle",
-                    "type": "text",
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "==",
-                                "value": "machine"
-                            }
-                        ]
-                    ]
-                },
-                {
-                    "key": "field_mf_machine_image",
-                    "label": "Image",
-                    "name": "image",
-                    "type": "image",
-                    "return_format": "array",
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "!=",
-                                "value": "lathes_list"
-                            }
-                        ]
-                    ]
-                },
-                {
-                    "key": "field_mf_machine_description",
-                    "label": "Description",
-                    "name": "description",
-                    "type": "textarea",
-                    "rows": 3,
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "in",
-                                "value": ["detailed_machine", "boring_mill"]
-                            }
-                        ]
-                    ]
-                },
-                {
-                    "key": "field_mf_machine_specs",
-                    "label": "Specifications",
-                    "name": "specs",
-                    "type": "repeater",
-                    "layout": "table",
-                    "button_label": "Add Spec",
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "in",
-                                "value": ["machine", "detailed_machine", "boring_mill", "surface_grinder"]
-                            }
-                        ]
-                    ],
+            "key": "field_mf_gallery",
+            "label": "Manufacturing Facility Gallery Blocks",
+            "name": "manufacturing_gallery",
+            "type": "flexible_content",
+            "instructions": "Configure the cards/blocks displayed in the gallery. Leave empty to fall back to the default 10 machines from the static HTML mockup.",
+            "required": 0,
+            "button_label": "Add Machine Card / block",
+            "layouts": {
+                "layout_mf_standard_card": {
+                    "key": "layout_mf_standard_card",
+                    "name": "standard_card",
+                    "label": "Standard Machine Card",
+                    "display": "block",
                     "sub_fields": [
                         {
-                            "key": "field_mf_machine_spec_item",
-                            "label": "Specification",
-                            "name": "spec",
-                            "type": "text"
-                        }
-                    ]
-                },
-                {
-                    "key": "field_mf_machine_left_desc",
-                    "label": "Left Column Description",
-                    "name": "left_desc",
-                    "type": "textarea",
-                    "rows": 3,
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "==",
-                                "value": "double_machine"
-                            }
-                        ]
-                    ]
-                },
-                {
-                    "key": "field_mf_machine_left_specs",
-                    "label": "Left Column Specifications",
-                    "name": "left_specs",
-                    "type": "repeater",
-                    "layout": "table",
-                    "button_label": "Add Left Spec",
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "==",
-                                "value": "double_machine"
-                            }
-                        ]
-                    ],
-                    "sub_fields": [
-                        {
-                            "key": "field_mf_machine_left_spec_item",
-                            "label": "Specification",
-                            "name": "spec",
-                            "type": "text"
-                        }
-                    ]
-                },
-                {
-                    "key": "field_mf_machine_right_title",
-                    "label": "Right Column Title",
-                    "name": "right_title",
-                    "type": "text",
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "==",
-                                "value": "double_machine"
-                            }
-                        ]
-                    ]
-                },
-                {
-                    "key": "field_mf_machine_right_specs",
-                    "label": "Right Column Specifications",
-                    "name": "right_specs",
-                    "type": "repeater",
-                    "layout": "table",
-                    "button_label": "Add Right Spec",
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "==",
-                                "value": "double_machine"
-                            }
-                        ]
-                    ],
-                    "sub_fields": [
-                        {
-                            "key": "field_mf_machine_right_spec_item",
-                            "label": "Specification",
-                            "name": "spec",
-                            "type": "text"
-                        }
-                    ]
-                },
-                {
-                    "key": "field_mf_machine_right_desc",
-                    "label": "Right Column Description",
-                    "name": "right_desc",
-                    "type": "textarea",
-                    "rows": 3,
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "==",
-                                "value": "double_machine"
-                            }
-                        ]
-                    ]
-                },
-                {
-                    "key": "field_mf_lathes_sections",
-                    "label": "Lathes Sub-sections",
-                    "name": "lathes_sections",
-                    "type": "repeater",
-                    "layout": "block",
-                    "button_label": "Add Sub-section",
-                    "conditional_logic": [
-                        [
-                            {
-                                "field": "field_mf_machine_type",
-                                "operator": "==",
-                                "value": "lathes_list"
-                            }
-                        ]
-                    ],
-                    "sub_fields": [
-                        {
-                            "key": "field_mf_lathes_section_title",
-                            "label": "Sub-section Title",
+                            "key": "field_mf_std_title",
+                            "label": "Machine Title",
                             "name": "title",
-                            "type": "text"
+                            "type": "text",
+                            "required": 1
                         },
                         {
-                            "key": "field_mf_lathes_section_items",
-                            "label": "Bullet Items",
-                            "name": "items",
+                            "key": "field_mf_std_subtitle",
+                            "label": "Machine Subtitle",
+                            "name": "subtitle",
+                            "type": "text",
+                            "instructions": "Sub-line text under the title (e.g. Travel details)"
+                        },
+                        {
+                            "key": "field_mf_std_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "required": 1,
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_mf_std_description",
+                            "label": "Description",
+                            "name": "description",
+                            "type": "textarea",
+                            "rows": 2,
+                            "instructions": "Optional short descriptive text (shown above specs if provided)"
+                        },
+                        {
+                            "key": "field_mf_std_specs",
+                            "label": "Specifications",
+                            "name": "specs",
                             "type": "repeater",
-                            "layout": "table",
-                            "button_label": "Add Item",
+                            "layout": "row",
+                            "button_label": "Add Spec",
                             "sub_fields": [
                                 {
-                                    "key": "field_mf_lathes_section_item_text",
-                                    "label": "Item Text",
-                                    "name": "item",
-                                    "type": "text"
+                                    "key": "field_mf_std_spec_text",
+                                    "label": "Spec Text",
+                                    "name": "spec_text",
+                                    "type": "text",
+                                    "required": 1
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "layout_mf_two_column_card": {
+                    "key": "layout_mf_two_column_card",
+                    "name": "two_column_card",
+                    "label": "Two-Column Split Card",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_mf_col_title",
+                            "label": "Main Machine Title",
+                            "name": "title",
+                            "type": "text",
+                            "required": 1
+                        },
+                        {
+                            "key": "field_mf_col_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "required": 1,
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_mf_col_col1_desc",
+                            "label": "Column 1 Description",
+                            "name": "col1_desc",
+                            "type": "textarea",
+                            "rows": 3
+                        },
+                        {
+                            "key": "field_mf_col_col1_specs",
+                            "label": "Column 1 Specifications",
+                            "name": "col1_specs",
+                            "type": "repeater",
+                            "layout": "row",
+                            "button_label": "Add Column 1 Spec",
+                            "sub_fields": [
+                                {
+                                    "key": "field_mf_col_col1_spec_text",
+                                    "label": "Spec Text",
+                                    "name": "spec_text",
+                                    "type": "text",
+                                    "required": 1
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_mf_col_col2_title",
+                            "label": "Column 2 Title",
+                            "name": "col2_title",
+                            "type": "text",
+                            "instructions": "E.g., 'DARBERT MANUAL MILLING'"
+                        },
+                        {
+                            "key": "field_mf_col_col2_specs",
+                            "label": "Column 2 Specifications",
+                            "name": "col2_specs",
+                            "type": "repeater",
+                            "layout": "row",
+                            "button_label": "Add Column 2 Spec",
+                            "sub_fields": [
+                                {
+                                    "key": "field_mf_col_col2_spec_text",
+                                    "label": "Spec Text",
+                                    "name": "spec_text",
+                                    "type": "text",
+                                    "required": 1
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_mf_col_col2_desc",
+                            "label": "Column 2 Description",
+                            "name": "col2_desc",
+                            "type": "textarea",
+                            "rows": 3
+                        }
+                    ]
+                },
+                "layout_mf_text_list_card": {
+                    "key": "layout_mf_text_list_card",
+                    "name": "text_list_card",
+                    "label": "Text Lists Card (Lathes list)",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_mf_list_sections",
+                            "label": "List Sections",
+                            "name": "sections",
+                            "type": "repeater",
+                            "layout": "block",
+                            "button_label": "Add List Section",
+                            "sub_fields": [
+                                {
+                                    "key": "field_mf_list_section_title",
+                                    "label": "Section Title",
+                                    "name": "section_title",
+                                    "type": "text",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_mf_list_section_items",
+                                    "label": "List Items",
+                                    "name": "items",
+                                    "type": "repeater",
+                                    "layout": "row",
+                                    "button_label": "Add Item",
+                                    "sub_fields": [
+                                        {
+                                            "key": "field_mf_list_item_text",
+                                            "label": "Item Text",
+                                            "name": "item_text",
+                                            "type": "text",
+                                            "required": 1
+                                        }
+                                    ]
                                 }
                             ]
                         }
                     ]
                 }
-            ]
+            }
         }
     ],
     "location": [
@@ -285,6 +236,13 @@
             }
         ]
     ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
     "active": true,
-    "modified": 1781264422
+    "description": "Custom fields for the Manufacturing Facility page template.",
+    "modified": 1781697300
 }

@@ -26,7 +26,7 @@ if (!empty($list)):
 	<section class="bg-white text-black py-section-padding px-margin-mobile md:px-margin-desktop pt-0">
 		<div class="max-w-[1280px] mx-auto w-full">
 			<?php if ($style_mode === 'light'): ?>
-				<div class="p-6 bg-[#f7f9fb] border border-neutral-200 clear-both text-black">
+				<div class="p-6 mb-8 bg-[#f7f9fb] border border-neutral-200 clear-both text-black">
 					<?php if (!empty($title)): ?>
 						<h3 class="font-headline-md text-headline-md text-[#68000e] mb-6 uppercase"><?= esc_html($title); ?></h3>
 					<?php endif; ?>
@@ -61,7 +61,8 @@ if (!empty($list)):
 							<?php if (!empty($title)): ?>
 								<h3
 									class="font-headline-md text-base md:text-lg uppercase tracking-wider text-white font-extrabold">
-									<?= esc_html($title); ?></h3>
+									<?= esc_html($title); ?>
+								</h3>
 							<?php endif; ?>
 						</div>
 

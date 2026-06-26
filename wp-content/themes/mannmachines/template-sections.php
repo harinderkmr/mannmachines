@@ -5,7 +5,7 @@
  * @package MannMachines
  */
 
-get_header();
+get_header('two');
 
 if (have_rows('page_sections')):
 

@@ -976,4 +976,5 @@ if (function_exists('acf_add_local_field_group')) {
             ),
         ),
     ));
+// 3. Manufacturing Facility details has been deleted.
 }
