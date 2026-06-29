@@ -1,0 +1,114 @@
+{
+    "key": "group_theme_options",
+    "title": "Theme Options",
+    "fields": [
+        {
+            "key": "field_options_header_cta_text",
+            "label": "Header CTA Text",
+            "name": "header_cta_text",
+            "type": "text",
+            "default_value": "Get a Quote"
+        },
+        {
+            "key": "field_options_header_cta_link",
+            "label": "Header CTA Link",
+            "name": "header_cta_link",
+            "type": "text",
+            "default_value": "/about-us/#about"
+        },
+        {
+            "key": "field_options_copyright",
+            "label": "Copyright Text",
+            "name": "copyright",
+            "type": "text",
+            "default_value": "© 2024 MANN HYDRAULICS. ENGINEERED FOR PRECISION. ALL RIGHTS RESERVED."
+        },
+        {
+            "key": "field_options_footer_logo",
+            "label": "Footer Logo Image",
+            "name": "footer_logo",
+            "type": "image",
+            "return_format": "array"
+        },
+        {
+            "key": "field_options_footer_description",
+            "label": "Footer Description",
+            "name": "footer_description",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "World-class hydraulic engineering and manufacturing. From deep-sea exploration to aerospace actuators, we provide the force that moves the modern world."
+        },
+        {
+            "key": "field_options_social_links",
+            "label": "Social Links",
+            "name": "social_links",
+            "type": "repeater",
+            "layout": "table",
+            "sub_fields": [
+                {
+                    "key": "field_options_social_icon",
+                    "label": "Icon Name (Material Icons)",
+                    "name": "icon",
+                    "type": "text"
+                },
+                {
+                    "key": "field_options_social_link",
+                    "label": "URL",
+                    "name": "link",
+                    "type": "url"
+                }
+            ]
+        },
+        {
+            "key": "field_options_footer_phone",
+            "label": "Phone",
+            "name": "footer_phone",
+            "type": "text",
+            "default_value": "+1 (800) HYDRAULICS"
+        },
+        {
+            "key": "field_options_footer_email",
+            "label": "Email",
+            "name": "footer_email",
+            "type": "text",
+            "default_value": "engineering@mannhydraulics.com"
+        },
+        {
+            "key": "field_options_footer_address",
+            "label": "Address",
+            "name": "footer_address",
+            "type": "text",
+            "default_value": "Global HQ: Munich, Germany"
+        },
+        {
+            "key": "field_options_footer_map_image",
+            "label": "Map Image",
+            "name": "footer_map_image",
+            "type": "image",
+            "return_format": "array"
+        },
+        {
+            "key": "field_options_footer_map_location",
+            "label": "Map Location Label",
+            "name": "footer_map_location",
+            "type": "text",
+            "default_value": "Munich"
+        },
+        {
+            "key": "field_options_footer_map_link",
+            "label": "Map Directions URL",
+            "name": "footer_map_link",
+            "type": "url"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "acf-options"
+            }
+        ]
+    ],
+    "active": true
+}

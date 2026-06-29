@@ -12,38 +12,38 @@ $address = get_sub_field('address');
 $shortcode = get_sub_field('form_shortcode');
 ?>
 
-<section
+<section id="enquiry-form"
 	class="orange-red-gradient text-white py-section-padding px-margin-mobile md:px-margin-desktop diagonal-bg border-bottom">
 	<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg pt-12">
 		<!-- Left Side: Address Details -->
 		<div>
 			<?php if ($title): ?>
 				<h2 class="font-display-lg text-[48px] md:text-[64px] uppercase mb-8"><?= esc_html($title); ?></h2>
+			<?php endif; ?>
+
+			<div class="space-y-4 font-body-lg">
+				<?php if ($phone): ?>
+					<div class="flex items-center gap-4">
+						<span class="material-symbols-outlined">call</span>
+						<span><?= esc_html($phone); ?></span>
+					</div>
 				<?php endif; ?>
 
-				<div class="space-y-4 font-body-lg">
-					<?php if ($phone): ?>
-						<div class="flex items-center gap-4">
-							<span class="material-symbols-outlined">call</span>
-							<span><?= esc_html($phone); ?></span>
-						</div>
-					<?php endif; ?>
+				<?php if ($email): ?>
+					<div class="flex items-center gap-4">
+						<span class="material-symbols-outlined">mail</span>
+						<a href="mailto:<?= esc_attr($email); ?>"
+							class="text-white hover:text-white/80"><?= esc_html($email); ?></a>
+					</div>
+				<?php endif; ?>
 
-					<?php if ($email): ?>
-						<div class="flex items-center gap-4">
-							<span class="material-symbols-outlined">mail</span>
-							<a href="mailto:<?= esc_attr($email); ?>"
-								class="text-white hover:text-white/80"><?= esc_html($email); ?></a>
-						</div>
-					<?php endif; ?>
-
-					<?php if ($address): ?>
-						<div class="flex items-center gap-4">
-							<span class="material-symbols-outlined">location_on</span>
-							<span><?= esc_html($address); ?></span>
-						</div>
-					<?php endif; ?>
-				</div>
+				<?php if ($address): ?>
+					<div class="flex items-center gap-4">
+						<span class="material-symbols-outlined">location_on</span>
+						<span><?= esc_html($address); ?></span>
+					</div>
+				<?php endif; ?>
+			</div>
 		</div>
 
 		<!-- Right Side: Contact Form -->

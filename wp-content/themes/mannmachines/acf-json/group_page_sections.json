@@ -5054,6 +5054,27 @@
                             "ui_off_text": ""
                         },
                         {
+                            "key": "field_icon_chk_icon_color",
+                            "label": "Icon Color",
+                            "name": "icon_color",
+                            "aria-label": "",
+                            "type": "color_picker",
+                            "instructions": "Choose a custom color for the checklist icons. Leave empty to use default colors.",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "enable_opacity": 0,
+                            "return_format": "string",
+                            "custom_palette_source": "",
+                            "palette_colors": "",
+                            "show_color_wheel": true
+                        },
+                        {
                             "key": "field_icon_chk_title",
                             "label": "Title",
                             "name": "title",
@@ -5757,5 +5778,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1782475550
+    "modified": 1782716181
 }
